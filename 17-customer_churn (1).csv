@@ -1,0 +1,1013 @@
+CustomerID,Name,Gender,Age,City,SignupDate,Plan,Contract,MonthlyCharges,TenureMonths,TotalCharges,SupportCalls,PaymentMethod,SeniorCitizen,SatisfactionScore,Churn
+CUST1113,"Menon, Hari",Male,66.0,Bengaluru,09/07/2025,Standard,One year,521.61,13,6780.93,0,Debit Card,True,2.0,1
+CUST1795,"Menon, Suresh",Male,18.0,  KOLLAM ,08/21/2026,Standard,One year,503.05,2,1006.1,2,Net Banking,False,1.0,1
+CUST1817,"Menon, Arjun",,74.0,Bengaluru,03/11/2023,Standard,One year,538.37,44,23688.28,3,UPI,True,4.0,0
+CUST1510,"iyer, pooja",Female,66.0,Thiruvananthapuram,10/11/2025,Standard,Month-to-month,494.45,12,5933.4,2,Credit Card,True,,0
+CUST1492,"Krishnan, Gayathri",,38.0,Kochi,05/19/2025,Standard,Month-to-month,520.1,17,8841.7,0,UPI,False,1.0,0
+CUST1836,"Rao, Divya",Female,,Kochi,03/01/2021,Basic,One year,190.07,69,13114.83,0,Credit Card,,3.0,0
+CUST1482,"rao, vishnu",Male,25.0,KOZHIKODE,01/19/2026,Standard,Two year,465.3,9,4187.7,4,Cash,False,3.0,0
+CUST1271,"Menon, Aditya",Male,32.0,Chennai,11/16/2023,Premium,Month-to-month,850.1,36,30603.6,1,UPI,False,3.0,1
+CUST1294,"Rao, Priya",Female,35.0,Kozhikode,07/03/2021,Standard,One year,483.23,64,30926.72,0,Net Banking,False,4.0,0
+CUST1595,"Kumar, Kavya",Female,28.0,  Thiruvananthapuram ,12/26/2020,Premium,One year,827.75,71,58770.25,1,Debit Card,False,1.0,0
+CUST1786,"Thomas, Suresh",Male,61.0,CHENNAI,12/04/2024,Standard,One year,524.69,23,12067.87,1,UPI,True,4.0,0
+CUST1658,"Menon, Manoj",Male,23.0,Kollam,01/16/2024,Basic,One year,265.99,33,8777.67,0,Net Banking,False,3.0,0
+CUST1747,"Reddy, Anand",Male,37.0,Kochi,12/06/2022,Standard,Two year,524.74,47,24662.78,2,Cash,False,1.0,0
+CUST1853,"  THOMAS, KIRAN ",Male,32.0,Kochi,03/26/2026,Standard,One year,519.2,7,3634.4,1,Debit Card,False,1.0,1
+CUST1978,"Menon, Rohan",Male,50.0,Bengaluru,07/30/2026,Premium,One year,815.52,3,2446.56,1,Cash,False,5.0,0
+CUST1717,"Reddy, Aditya",,30.0,Kochi,08/07/2026,Premium,Month-to-month,791.81,2,1583.62,0,UPI,False,3.0,1
+CUST1446,"  Gupta, Arun ",Male,22.0,Kochi,08/05/2025,Standard,Month-to-month,531.63,15,7974.45,0,Cash,False,1.0,1
+CUST1913,"Kumar, Sruthi",Female,34.0,Kochi,03/04/2024,Premium,Month-to-month,797.7,32,25526.4,1,Net Banking,False,2.0,1
+CUST1216,"Pillai, Aditya",Male,49.0,Thrissur,01/21/2025,Standard,Two year,518.36,21,10885.56,1,Net Banking,False,1.0,0
+CUST1716,"Pillai, Meera",Female,52.0,Thrissur,06/13/2023,Standard,Month-to-month,487.6,41,19991.6,1,Debit Card,False,2.0,0
+CUST1024,"Thomas, Anjali",Female,62.0,Kozhikode,05/21/2021,Basic,Month-to-month,369.36,66,24377.76,1,Credit Card,True,4.0,0
+CUST1899,"  Thomas, Sneha ",Female,68.0,Bengaluru,05/12/2025,Basic,Month-to-month,346.47,17,5889.99,2,Debit Card,True,,1
+CUST1493,"Rao, Lakshmi",Female,52.0,  Thiruvananthapuram ,01/26/2025,Basic,Two year,227.89,21,4785.69,1,Credit Card,False,3.0,0
+CUST1563,"Iyer, Nikhil",Male,39.0,Kozhikode,02/28/2023,Basic,Month-to-month,304.83,44,13412.52,1,Cash,False,4.0,1
+CUST1009,"nair, rahul",Male,62.0,Thiruvananthapuram,12/16/2025,Standard,One year,485.03,10,4850.3,2,Debit Card,True,5.0,0
+CUST1701,"JOSEPH, NISHA",,74.0,BENGALURU,08/18/2026,Standard,Month-to-month,498.43,2,996.86,0,Cash,True,4.0,0
+CUST1350,"SHARMA, DIVYA",Female,20.0,Kollam,05/24/2024,Basic,Two year,319.83,29,9275.07,1,UPI,False,5.0,0
+CUST1025,"DAS, SNEHA",Female,28.0,KOLLAM,02/18/2026,Standard,Month-to-month,481.04,8,3848.32,2,Credit Card,False,5.0,1
+CUST1680,"Krishnan, Gayathri",Female,59.0,  Thrissur ,07/22/2023,Premium,Month-to-month,825.15,39,32180.85,3,Credit Card,False,4.0,1
+CUST1505,"Das, Suresh",Male,62.0,KOCHI,09/09/2024,Standard,Month-to-month,512.98,26,13337.48,1,Credit Card,True,1.0,1
+CUST1921,"  joseph, aishwarya ",Female,38.0,Kochi,06/27/2026,Basic,One year,332.68,4,1330.72,4,Debit Card,False,4.0,0
+CUST1316,"Menon, Deepa",Female,48.0,,04/09/2023,Premium,Two year,819.61,43,35243.23,1,Net Banking,False,5.0,0
+CUST1935,"  Iyer, Sruthi ",Female,27.0,  Kozhikode ,11/25/2020,Basic,Two year,228.66,72,16463.52,0,UPI,False,2.0,0
+CUST1986,"Varma, Sruthi",Female,32.0,Bengaluru,10/18/2023,Premium,Month-to-month,753.11,36,27111.96,0,Credit Card,False,5.0,0
+CUST1146,"reddy, arjun",Male,33.0,Thiruvananthapuram,01/23/2026,Basic,Month-to-month,233.37,9,2100.33,0,Credit Card,False,4.0,0
+CUST1564,"Nair, Meera",Female,51.0,KOCHI,04/15/2021,Basic,Month-to-month,257.93,67,17281.31,2,Credit Card,False,2.0,0
+CUST1060,"nair, anjali",Female,34.0,thrissur,01/07/2023,Basic,One year,348.35,46,16024.1,5,Credit Card,False,2.0,0
+CUST1865,"  Patel, Aishwarya ",Female,50.0,Kochi,07/24/2025,Standard,Month-to-month,405.62,15,6084.3,2,Net Banking,False,5.0,1
+CUST1791,"Iyer, Nikhil",Male,25.0,  Kochi ,01/04/2024,Standard,Two year,455.76,34,15495.84,3,UPI,False,4.0,0
+CUST1961,"Menon, Aditya",Male,73.0,Kollam,06/25/2026,Basic,Month-to-month,359.76,4,1439.04,1,UPI,True,4.0,1
+CUST1013,"Menon, Meera",Female,71.0,Chennai,10/13/2025,Standard,Month-to-month,484.95,12,5819.4,3,Debit Card,True,5.0,1
+CUST1906,"Pillai, Hari",Male,68.0,Chennai,02/14/2025,Standard,Month-to-month,481.48,20,9629.6,1,,True,3.0,1
+CUST1914,"Krishnan, Anjali",Female,73.0,Thiruvananthapuram,05/15/2022,Premium,Month-to-month,820.7,54,44317.8,1,Cash,True,5.0,0
+CUST1478,"  Das, Aishwarya ",Female,40.0,kollam,04/21/2023,Basic,Month-to-month,253.62,42,10652.04,0,Net Banking,False,2.0,0
+CUST1289,"  Menon, Nikhil ",Male,53.0,Thrissur,02/06/2021,Basic,Month-to-month,271.69,69,18746.61,1,UPI,False,5.0,0
+CUST1142,"kumar, arjun",Male,19.0,Bengaluru,09/25/2025,Standard,Month-to-month,459.26,13,5970.38,0,Net Banking,False,4.0,0
+CUST1800,"Rao, Anand",Male,41.0,Kollam,11/19/2022,Basic,Month-to-month,3499.0,48,167952.0,0,UPI,False,,0
+CUST1099,"Rao, Nikhil",Male,33.0,Kollam,09/13/2023,Basic,Two year,275.88,38,10483.44,0,UPI,False,2.0,0
+CUST1696,"Krishnan, Lakshmi",Female,51.0,Kochi,05/25/2026,Basic,Month-to-month,260.86,5,1304.3,1,Cash,False,1.0,0
+CUST1110,"KRISHNAN, ADITYA",Male,25.0,Thrissur,04/27/2025,Premium,Month-to-month,883.4,18,15901.2,0,Cash,False,,1
+CUST1739,"Menon, Divya",Female,50.0,thrissur,09/12/2022,Basic,One year,244.62,50,12231.0,0,UPI,False,4.0,0
+CUST1719,"  rao, priya ",Female,24.0,Thrissur,09/09/2022,Basic,Month-to-month,343.26,50,17163.0,1,UPI,False,1.0,0
+CUST1709,"IYER, MANOJ",Male,25.0,Kochi,03/09/2022,Standard,Month-to-month,456.57,56,25567.92,2,Debit Card,False,,0
+CUST1377,"Krishnan, Meera",Female,49.0,Chennai,09/02/2024,Premium,Two year,784.03,26,20384.78,0,Net Banking,False,5.0,0
+CUST1929,"Thomas, Kavya",Female,23.0,Kochi,12/23/2022,Standard,Month-to-month,501.08,46,23049.68,1,UPI,False,4.0,0
+CUST1451,"Thomas, Lakshmi",Female,40.0,  Chennai ,06/20/2026,Basic,Month-to-month,323.55,4,1294.2,1,Net Banking,False,1.0,1
+CUST1094,"Varma, Priya",Female,20.0,Kochi,11/02/2025,Standard,Month-to-month,518.73,12,6224.76,2,Net Banking,False,4.0,1
+CUST1409,"Pillai, Kiran",Male,44.0,Bengaluru,06/01/2022,Basic,One year,256.67,53,13603.51,2,Debit Card,False,1.0,0
+CUST1511,"Krishnan, Nisha",Female,22.0,Kochi,04/27/2022,Standard,Month-to-month,461.28,54,24909.12,3,Debit Card,False,1.0,1
+CUST1108,"Das, Arun",Male,63.0,,08/28/2022,Basic,One year,294.58,50,14729.0,1,Debit Card,True,,0
+CUST1998,"Iyer, Sneha",Female,47.0,Bengaluru,01/31/2025,Basic,Two year,339.12,21,7121.52,3,Cash,False,2.0,1
+CUST1125,"Sharma, Kavya",Female,24.0,kozhikode,02/18/2021,Premium,Month-to-month,792.64,69,54692.16,2,Cash,False,2.0,0
+CUST1610,"Patel, Divya",Female,33.0,  Thiruvananthapuram ,07/18/2022,Standard,Month-to-month,465.11,52,24185.72,2,UPI,False,4.0,0
+CUST1034,"Kumar, Priya",Female,69.0,Thrissur,08/22/2022,Basic,Month-to-month,329.46,51,16802.46,1,Net Banking,True,3.0,0
+CUST1053,"Sharma, Sanjay",Male,35.0,Kozhikode,04/11/2024,Basic,One year,331.09,31,10263.79,0,Debit Card,False,4.0,0
+CUST1140,"joseph, gayathri",Female,34.0,Thiruvananthapuram,02/23/2022,Basic,Month-to-month,334.55,57,19069.35,4,Cash,False,1.0,1
+CUST1514,"Das, Sneha",Female,34.0,Kozhikode,03/22/2024,Standard,Month-to-month,473.84,31,14689.04,2,UPI,False,4.0,0
+CUST1542,"MENON, NIKHIL",Male,23.0,Kochi,07/10/2023,Standard,Month-to-month,505.19,40,20207.6,2,Net Banking,False,3.0,1
+CUST1171,"menon, aditya",Male,32.0,Kozhikode,10/27/2024,Standard,One year,513.56,24,12325.44,0,Credit Card,False,1.0,0
+CUST1507,"krishnan, kiran",Male,69.0,KOCHI,08/29/2025,Premium,Month-to-month,840.96,14,11773.44,3,Net Banking,True,5.0,1
+CUST1705,"  Das, Priya ",Female,58.0,  Bengaluru ,04/29/2025,Standard,Month-to-month,526.73,18,9481.14,0,Net Banking,False,1.0,1
+CUST1673,"  iyer, vishnu ",Male,21.0,Thiruvananthapuram,11/10/2022,Basic,Month-to-month,368.61,48,17693.28,4,Cash,False,5.0,0
+CUST1970,"Thomas, Hari",Male,74.0,Chennai,09/27/2024,Standard,Two year,540.28,25,13507.0,1,UPI,True,3.0,0
+CUST1650,"Iyer, Vivek",Male,39.0,Kochi,01/12/2024,Premium,Month-to-month,795.01,34,27030.34,0,,False,1.0,0
+CUST1445,"Pillai, Lakshmi",Female,41.0,Bengaluru,09/19/2024,Standard,Month-to-month,499.26,25,12481.5,2,Credit Card,False,,0
+CUST1974,"Das, Rohan",Male,63.0,Kollam,08/18/2024,Standard,Month-to-month,535.98,26,13935.48,3,UPI,True,5.0,1
+CUST1228,"  Patel, Kavya ",Female,28.0,Thrissur,04/04/2025,Basic,Two year,273.89,19,5203.91,1,Debit Card,False,1.0,0
+CUST1781,"thomas, kavya",Female,53.0,thiruvananthapuram,08/06/2026,Basic,Month-to-month,220.32,2,440.64,3,Cash,False,3.0,1
+CUST1729,"das, priya",Female,48.0,Thiruvananthapuram,12/07/2024,Basic,Month-to-month,282.89,23,6506.47,2,Credit Card,False,4.0,0
+CUST1737,"Menon, Manoj",Male,54.0,Bengaluru,08/10/2025,Basic,Month-to-month,278.83,14,3903.62,0,Net Banking,False,5.0,1
+CUST1299,"RAO, ARUN",Male,,Thiruvananthapuram,09/24/2023,Standard,Month-to-month,436.15,37,16137.55,3,Net Banking,,2.0,1
+CUST1186,"Reddy, Manoj",Male,35.0,Thiruvananthapuram,02/27/2024,Basic,Month-to-month,301.37,32,9643.84,3,Debit Card,False,3.0,1
+CUST1722,"Varma, Deepa",Female,65.0,THIRUVANANTHAPURAM,12/22/2021,Basic,One year,363.9,59,21470.1,0,UPI,True,2.0,0
+CUST1484,"Rao, Vivek",Male,,  Thiruvananthapuram ,08/05/2026,Basic,One year,286.31,2,572.62,2,UPI,,5.0,0
+CUST1767,"Rao, Hari",Male,63.0,,06/23/2025,Basic,Two year,293.36,16,4693.76,3,Net Banking,True,1.0,0
+CUST1168,"KRISHNAN, KIRAN",Male,37.0,  THIRUVANANTHAPURAM ,03/07/2026,Standard,Month-to-month,491.8,7,3442.6,1,UPI,False,3.0,1
+CUST1715,"Menon, Aishwarya",Female,36.0,Kochi,09/02/2023,Basic,Month-to-month,336.34,38,12780.92,0,Debit Card,False,1.0,1
+CUST1684,"  Pillai, Vivek ",Male,23.0,CHENNAI,02/24/2022,Basic,Month-to-month,272.12,57,15510.84,1,Cash,False,1.0,0
+CUST1503,"Reddy, Divya",Female,33.0,kochi,02/23/2023,Basic,One year,233.59,44,10277.96,1,Debit Card,False,4.0,0
+CUST1568,"Varma, Priya",Female,50.0,Chennai,02/29/2024,Premium,One year,814.49,32,26063.68,1,Net Banking,False,5.0,0
+CUST1642,"thomas, asha",Female,73.0,kochi,03/06/2022,Basic,Month-to-month,282.43,56,15816.08,1,UPI,True,4.0,0
+CUST1447,"Pillai, Asha",Female,25.0,Kochi,11/15/2024,Basic,One year,327.66,23,7536.18,1,Debit Card,False,3.0,0
+CUST1530,"Gupta, Nisha",Female,63.0,Kozhikode,11/10/2024,Basic,One year,330.89,24,7941.36,1,Cash,True,5.0,0
+CUST1446,"  Gupta, Arun ",Male,22.0,Kochi,08/05/2025,Standard,Month-to-month,531.63,15,7974.45,0,Cash,False,1.0,1
+CUST1925,"  PILLAI, SNEHA ",Female,50.0,Thiruvananthapuram,12/07/2022,Basic,Month-to-month,332.58,47,15631.26,1,Credit Card,False,2.0,0
+CUST1361,"Krishnan, Revathi",Female,55.0,,03/22/2022,Standard,Two year,491.79,56,27540.24,1,Cash,False,5.0,0
+CUST1431,"Rao, Sneha",Female,65.0,KOZHIKODE,11/07/2021,Standard,Month-to-month,497.66,60,29859.6,0,,True,5.0,0
+CUST1419,"  Sharma, Nisha ",Female,26.0,Kollam,09/11/2023,Basic,Month-to-month,281.29,38,10689.02,2,Net Banking,False,4.0,0
+CUST1812,"gupta, nisha",Female,33.0,THIRUVANANTHAPURAM,03/05/2023,Standard,One year,532.45,44,23427.8,1,Credit Card,False,5.0,0
+CUST1318,"Pillai, Pooja",Female,32.0,  THRISSUR ,03/23/2023,Standard,Month-to-month,506.01,43,21758.43,1,UPI,False,1.0,0
+CUST1026,"Das, Hari",Male,29.0,KOCHI,11/02/2022,Standard,Month-to-month,495.46,48,23782.08,2,Cash,False,4.0,0
+CUST1057,"Pillai, Rohan",Male,47.0,Chennai,08/06/2022,Basic,Month-to-month,201.91,51,10297.41,0,Credit Card,False,4.0,0
+CUST1046,"Rao, Suresh",Male,69.0,Kollam,02/04/2026,Basic,One year,304.33,8,2434.64,1,Debit Card,True,2.0,0
+CUST1609,"IYER, DIVYA",Female,68.0,  KOZHIKODE ,10/01/2026,Premium,Month-to-month,798.3,1,798.3,3,Credit Card,True,3.0,1
+CUST1983,"Sharma, Lakshmi",Female,32.0,kochi,10/20/2025,Premium,Two year,819.85,12,9838.2,3,Cash,False,5.0,0
+CUST1743,"SHARMA, ARJUN",Male,50.0,KOZHIKODE,04/24/2023,Premium,One year,718.25,42,30166.5,3,UPI,False,5.0,0
+CUST1098,"thomas, sruthi",Female,71.0,Chennai,11/24/2022,Basic,Month-to-month,369.34,47,17358.98,0,UPI,True,4.0,0
+CUST1570,"Thomas, Deepa",Female,22.0,Thiruvananthapuram,12/13/2025,Standard,One year,484.78,10,4847.8,1,UPI,False,3.0,0
+CUST1164,"Thomas, Suresh",Male,52.0,Kochi,04/24/2021,Premium,Month-to-month,819.36,67,54897.12,3,Net Banking,False,4.0,0
+CUST1509,"Thomas, Manoj",Male,42.0,KOZHIKODE,12/10/2025,Standard,Two year,521.99,10,5219.9,1,UPI,False,5.0,0
+CUST1693,"PATEL, SRUTHI",Female,30.0,Bengaluru,03/09/2024,Basic,Month-to-month,304.2,32,9734.4,1,Net Banking,False,5.0,0
+CUST1972,"Rao, Rahul",Male,28.0,thrissur,05/26/2021,Standard,Two year,491.2,66,32419.2,0,Cash,False,2.0,0
+CUST1789,"Patel, Aditya",Male,26.0,KOZHIKODE,01/08/2021,Basic,Two year,352.4,70,24668.0,1,Cash,False,2.0,0
+CUST1043,"Rao, Hari",Male,43.0,Kochi,02/03/2023,Basic,Month-to-month,356.25,45,16031.25,2,Net Banking,False,4.0,0
+CUST1984,"Thomas, Pooja",Female,61.0,Bengaluru,03/10/2026,Standard,One year,490.32,7,3432.24,3,Cash,True,2.0,1
+CUST1237,"patel, kiran",,31.0,Thrissur,06/12/2026,Standard,Month-to-month,470.08,4,1880.32,0,Net Banking,False,2.0,0
+CUST1063,"Rao, Pooja",Female,74.0,Kochi,09/16/2022,Basic,One year,277.99,50,13899.5,0,UPI,True,2.0,0
+CUST1603,"Pillai, Rajesh",Male,55.0,Thiruvananthapuram,06/05/2025,Standard,Two year,537.34,17,9134.78,2,Cash,False,,0
+CUST1996,"Pillai, Asha",Female,68.0,Kollam,02/04/2024,Basic,Two year,308.32,33,10174.56,1,Cash,True,1.0,0
+CUST1163,"Thomas, Rahul",Male,52.0,thrissur,03/12/2021,Standard,Month-to-month,533.5,68,36278.0,0,Credit Card,False,2.0,0
+CUST1038,"Thomas, Vivek",,37.0,  Kochi ,01/13/2021,Premium,Month-to-month,727.71,70,50939.7,2,UPI,False,4.0,0
+CUST1598,"  Iyer, Asha ",Female,72.0,THRISSUR,06/26/2021,Basic,Month-to-month,314.42,65,20437.3,0,Cash,True,3.0,0
+CUST1783,"Rao, Nikhil",,36.0,Kochi,12/09/2025,Basic,Month-to-month,279.98,10,2799.8,0,Net Banking,False,3.0,0
+CUST1362,"Varma, Vishnu",Male,26.0,Thrissur,06/05/2025,Premium,Month-to-month,755.69,17,12846.73,1,UPI,False,3.0,1
+CUST1153,"SHARMA, ANAND",Male,43.0,Kochi,01/01/2021,Standard,Two year,562.65,70,39385.5,3,Net Banking,False,2.0,0
+CUST1222,"Pillai, Priya",Female,41.0,Bengaluru,11/09/2023,Standard,Month-to-month,484.17,36,17430.12,0,Cash,False,3.0,0
+CUST1926,"MENON, ANJALI",Female,42.0,,12/08/2021,Basic,One year,228.01,59,13452.59,1,Credit Card,False,1.0,0
+CUST1689,"  Patel, Pooja ",Female,52.0,Kollam,07/05/2025,Basic,Two year,330.12,16,5281.92,2,Cash,False,2.0,0
+CUST1138,"Krishnan, Vishnu",Male,,,11/18/2022,Standard,One year,487.21,48,23386.08,0,UPI,,3.0,0
+CUST1336,"Iyer, Gayathri",Female,22.0,  Thrissur ,08/17/2023,Standard,Two year,476.72,39,18592.08,1,Net Banking,False,4.0,0
+CUST1556,"Gupta, Deepa",Female,29.0,Thiruvananthapuram,08/19/2021,Basic,One year,268.29,63,16902.27,1,Credit Card,False,4.0,0
+CUST1620,"SHARMA, NIKHIL",Male,61.0,Chennai,05/13/2026,Basic,Two year,257.49,5,1287.45,0,Debit Card,True,4.0,0
+CUST1683,"Kumar, Divya",Female,74.0,Kollam,08/16/2025,Premium,Two year,844.37,14,11821.18,2,UPI,True,3.0,1
+CUST1962,"reddy, divya",Female,20.0,  THIRUVANANTHAPURAM ,05/27/2021,Standard,One year,527.93,66,34843.38,2,Cash,False,2.0,0
+CUST1733,"Iyer, Revathi",Female,47.0,Bengaluru,02/25/2023,Basic,Month-to-month,324.56,44,14280.64,1,Credit Card,False,5.0,1
+CUST1170,"VARMA, VIVEK",Male,60.0,Thiruvananthapuram,03/14/2022,Standard,Two year,490.67,56,27477.52,1,Debit Card,True,4.0,0
+CUST1552,"  GUPTA, MEERA ",Female,65.0,Kozhikode,09/10/2021,Basic,One year,290.51,62,18011.62,3,Cash,True,4.0,0
+CUST1590,"Thomas, Lakshmi",Female,29.0,Kochi,08/05/2024,Basic,Month-to-month,333.77,27,9011.79,4,Net Banking,False,3.0,1
+CUST1808,"patel, arjun",Male,22.0,  Chennai ,03/13/2024,Premium,Two year,4999.0,32,159968.0,1,UPI,False,2.0,0
+CUST1894,"NAIR, ASHA",Female,70.0,Thiruvananthapuram,11/14/2024,Basic,Month-to-month,268.79,23,6182.17,2,UPI,True,2.0,1
+CUST1061,"  Iyer, Lakshmi ",,33.0,Kozhikode,08/30/2026,Basic,Month-to-month,317.52,2,635.04,0,Credit Card,False,4.0,1
+CUST1713,"Pillai, Sneha",Female,31.0,Kochi,03/31/2025,Basic,One year,372.03,19,7068.57,2,UPI,False,5.0,1
+CUST1253,"  Gupta, Rohan ",Male,54.0,Bengaluru,05/25/2026,Standard,Two year,478.5,5,2392.5,0,Net Banking,False,3.0,0
+CUST1507,"krishnan, kiran",Male,69.0,KOCHI,08/29/2025,Premium,Month-to-month,840.96,14,11773.44,3,Net Banking,True,5.0,1
+CUST1558,"patel, nisha",Female,46.0,Thiruvananthapuram,12/20/2021,Premium,Month-to-month,787.87,59,46484.33,0,Credit Card,False,5.0,0
+CUST1785,"RAO, DEEPA",Female,,  Kochi ,09/03/2023,Premium,Month-to-month,825.91,38,31384.58,3,UPI,,5.0,0
+CUST1967,"RAO, ANAND",Male,61.0,Thrissur,02/25/2022,Premium,Month-to-month,868.5,56,48636.0,3,Credit Card,True,3.0,0
+CUST1601,"Nair, Sneha",Female,41.0,THRISSUR,08/25/2023,Premium,Month-to-month,906.15,38,34433.7,2,Cash,False,4.0,0
+CUST1685,"Nair, Asha",Female,59.0,Bengaluru,10/04/2022,Premium,Month-to-month,788.28,49,38625.72,0,UPI,False,2.0,0
+CUST1204,"Nair, Kiran",Male,74.0,,06/27/2026,Standard,Month-to-month,499.29,4,1997.16,1,UPI,True,3.0,1
+CUST1326,"Nair, Aditya",Male,65.0,Thiruvananthapuram,07/14/2024,Premium,One year,746.18,27,20146.86,3,UPI,True,5.0,0
+CUST1534,"Iyer, Kavya",Female,38.0,kochi,01/13/2025,Basic,One year,385.8,21,8101.8,2,UPI,False,2.0,1
+CUST1109,"Rao, Kavya",Female,27.0,  Kochi ,05/22/2022,Basic,One year,264.49,54,14282.46,0,Credit Card,False,1.0,0
+CUST1541,"IYER, ARUN",Male,37.0,Bengaluru,04/14/2022,Basic,Month-to-month,266.33,55,14648.15,3,Net Banking,False,5.0,0
+CUST1463,"KUMAR, RAHUL",Male,48.0,Thiruvananthapuram,05/17/2021,Premium,Two year,825.93,66,54511.38,1,Net Banking,False,4.0,0
+CUST1597,"Krishnan, Asha",Female,49.0,Thrissur,03/27/2024,Standard,One year,471.25,31,14608.75,1,Net Banking,False,3.0,0
+CUST1995,"  Reddy, Pooja ",Female,40.0,Thiruvananthapuram,04/13/2023,Basic,Two year,305.42,43,13133.06,1,UPI,False,3.0,0
+CUST1148,"Sharma, Revathi",Female,38.0,kochi,12/14/2024,Standard,Two year,552.98,22,12165.56,4,Net Banking,False,1.0,0
+CUST1632,"MENON, RAHUL",Male,61.0,Kollam,10/08/2022,Premium,Month-to-month,789.92,49,38706.08,1,Cash,True,2.0,1
+CUST1740,"Krishnan, Asha",Female,47.0,Bengaluru,09/16/2021,Standard,Month-to-month,508.31,62,31515.22,0,Cash,False,5.0,0
+CUST1897,"Menon, Sanjay",Male,58.0,BENGALURU,03/27/2025,Basic,Month-to-month,217.25,19,4127.75,2,UPI,False,4.0,1
+CUST1205,"NAIR, ADITYA",Male,33.0,KOCHI,12/29/2025,Basic,Month-to-month,334.85,10,3348.5,3,Net Banking,False,5.0,0
+CUST1736,"REDDY, LAKSHMI",Female,45.0,Thiruvananthapuram,03/07/2021,Standard,Month-to-month,495.84,68,33717.12,1,Debit Card,False,4.0,0
+CUST1049,"Nair, Kavya",Female,37.0,Bengaluru,01/12/2024,Basic,One year,320.03,34,10881.02,3,UPI,False,2.0,0
+CUST1128,"SHARMA, NISHA",,52.0,Thrissur,08/20/2023,Premium,One year,790.38,38,30034.44,1,UPI,False,2.0,0
+CUST1585,"Nair, Gayathri",Female,58.0,Chennai,11/12/2020,Basic,Month-to-month,314.89,72,22672.08,2,UPI,False,5.0,0
+CUST1644,"Patel, Kavya",Female,36.0,Kollam,11/30/2020,Standard,Month-to-month,526.82,72,37931.04,1,Net Banking,False,2.0,0
+CUST1702,"Kumar, Rajesh",Male,,Kochi,07/01/2023,Standard,Month-to-month,425.88,40,17035.2,3,Net Banking,,3.0,1
+CUST1399,"DAS, ROHAN",Male,49.0,  Kochi ,12/30/2021,Standard,One year,534.06,58,30975.48,0,Cash,False,3.0,0
+CUST1397,"  Das, Anand ",Male,59.0,Kollam,08/22/2022,Basic,One year,274.08,51,13978.08,3,Debit Card,False,3.0,0
+CUST1396,"Kumar, Kiran",Male,46.0,Thiruvananthapuram,07/01/2026,Basic,Month-to-month,321.7,4,1286.8,2,Credit Card,False,2.0,1
+CUST1771,"Patel, Sneha",Female,72.0,Kollam,01/26/2022,Basic,Two year,291.71,57,16627.47,2,Credit Card,True,3.0,0
+CUST1417,"Reddy, Vivek",Male,52.0,Kozhikode,08/08/2024,Premium,Two year,844.85,27,22810.95,1,Cash,False,2.0,0
+CUST1547,"Pillai, Gayathri",Female,73.0,Thiruvananthapuram,05/08/2026,Basic,One year,263.84,5,1319.2,0,Net Banking,True,3.0,0
+CUST1355,"Kumar, Aishwarya",Female,68.0,Kochi,01/04/2023,Basic,One year,322.84,46,14850.64,0,Credit Card,True,3.0,0
+CUST1467,"Pillai, Divya",Female,63.0,  Kochi ,08/28/2022,Basic,Month-to-month,331.31,50,16565.5,2,Net Banking,True,1.0,1
+CUST1592,"Krishnan, Kiran",Male,46.0,  Bengaluru ,12/12/2025,Premium,Two year,809.93,10,8099.3,1,Credit Card,False,1.0,1
+CUST1134,"PATEL, PRIYA",Female,61.0,kozhikode,07/16/2022,Basic,Month-to-month,252.26,52,13117.52,1,UPI,True,,1
+CUST1319,"Pillai, Meera",Female,42.0,,08/10/2021,Basic,Month-to-month,294.3,63,18540.9,3,UPI,False,3.0,0
+CUST1244,"Menon, Aishwarya",Female,32.0,  Kochi ,07/22/2021,Standard,Two year,529.57,64,33892.48,3,Cash,False,2.0,0
+CUST1297,"Thomas, Vivek",Male,70.0,Bengaluru,11/22/2025,Basic,Month-to-month,275.42,11,3029.62,1,Credit Card,True,5.0,0
+CUST1159,"Reddy, Sneha",Female,72.0,Kochi,12/20/2020,Basic,Month-to-month,345.09,71,24501.39,5,Debit Card,True,3.0,0
+CUST1799,"Patel, Suresh",Male,,  Thrissur ,09/26/2025,Basic,Month-to-month,319.37,13,4151.81,2,Credit Card,,1.0,1
+CUST1435,"Nair, Anand",,65.0,THIRUVANANTHAPURAM,08/24/2024,Basic,One year,268.17,26,6972.42,1,Net Banking,True,4.0,0
+CUST1875,"Sharma, Anjali",Female,50.0,Kochi,05/24/2024,Basic,Month-to-month,309.85,29,8985.65,2,Credit Card,False,2.0,1
+CUST1048,"rao, gayathri",Female,23.0,Kochi,08/28/2022,Standard,Month-to-month,438.82,50,21941.0,0,Net Banking,False,5.0,0
+CUST1074,"Thomas, Asha",Female,71.0,Thiruvananthapuram,04/19/2022,Standard,Two year,580.9,55,31949.5,0,Cash,True,1.0,0
+CUST1344,"Patel, Anjali",Female,54.0,Chennai,10/02/2025,Basic,Two year,258.15,13,3355.95,1,UPI,False,3.0,0
+CUST1242,"Reddy, Rajesh",Male,37.0,Bengaluru,08/25/2022,Standard,Two year,556.12,50,27806.0,3,UPI,False,2.0,0
+CUST1347,"Pillai, Revathi",Female,42.0,Thrissur,09/15/2026,Standard,Month-to-month,494.87,1,494.87,0,UPI,False,2.0,0
+CUST1513,"Krishnan, Sruthi",Female,63.0,Kochi,01/03/2024,Standard,Two year,496.36,34,16876.24,5,Net Banking,True,,1
+CUST1594,"Reddy, Aditya",Male,73.0,Kochi,05/26/2024,Standard,Month-to-month,534.9,29,15512.1,1,Cash,True,4.0,0
+CUST1277,"Reddy, Divya",Female,63.0,Kochi,05/21/2022,Standard,One year,559.52,54,30214.08,1,Cash,True,4.0,0
+CUST1582,"Patel, Sanjay",Male,62.0,thrissur,01/30/2023,Basic,Month-to-month,288.58,45,12986.1,3,Credit Card,True,2.0,1
+CUST1618,"sharma, kiran",Male,66.0,,04/13/2022,Standard,Month-to-month,559.73,55,30785.15,3,Net Banking,True,,1
+CUST1499,"Iyer, Kiran",Male,57.0,KOCHI,08/05/2022,Basic,Month-to-month,298.88,51,15242.88,0,Net Banking,False,4.0,0
+CUST1780,"Varma, Sneha",Female,33.0,Kochi,04/09/2022,Standard,One year,535.9,55,29474.5,4,UPI,False,4.0,0
+CUST1054,"Patel, Arjun",Male,33.0,THIRUVANANTHAPURAM,01/27/2021,Basic,Two year,350.82,70,24557.4,0,Credit Card,False,3.0,0
+CUST1939,"Gupta, Sruthi",Female,50.0,Thiruvananthapuram,03/16/2025,Standard,Two year,592.44,19,11256.36,3,Net Banking,False,2.0,1
+CUST1097,"Das, Pooja",Female,59.0,Bengaluru,02/25/2026,Basic,Month-to-month,277.05,8,2216.4,1,UPI,False,1.0,1
+CUST1806,"Pillai, Nisha",Female,65.0,Kozhikode,12/03/2020,Standard,Month-to-month,562.78,71,39957.38,2,,True,2.0,1
+CUST1643,"Gupta, Rajesh",,71.0,Thiruvananthapuram,08/23/2026,Standard,Month-to-month,459.84,2,919.68,2,Net Banking,True,5.0,1
+CUST1591,"krishnan, pooja",,49.0,bengaluru,10/10/2024,Premium,Month-to-month,820.6,25,20515.0,1,Debit Card,False,,0
+CUST1127,"Krishnan, Anjali",Female,71.0,Thrissur,11/01/2022,Standard,One year,520.51,48,24984.48,2,Credit Card,True,3.0,0
+CUST1491,"NAIR, GAYATHRI",Female,23.0,Kollam,11/21/2023,Premium,Two year,745.0,35,26075.0,0,Cash,False,3.0,0
+CUST1420,"  reddy, anjali ",Female,26.0,  Kochi ,06/04/2021,Basic,Month-to-month,297.16,65,19315.4,3,Cash,False,4.0,0
+CUST1991,"Rao, Asha",Female,65.0,Bengaluru,05/26/2026,Premium,Month-to-month,790.55,5,3952.75,1,Credit Card,True,5.0,1
+CUST1993,"Joseph, Vishnu",Male,59.0,Kochi,11/08/2022,Premium,Month-to-month,773.02,48,37104.96,2,Debit Card,False,2.0,1
+CUST1872,"PILLAI, MANOJ",Male,19.0,  kozhikode ,04/30/2024,Basic,Month-to-month,288.01,30,8640.3,2,Cash,False,,0
+CUST1659,"Rao, Vishnu",Male,60.0,Kochi,03/04/2025,Standard,Month-to-month,463.57,20,9271.4,0,Credit Card,True,2.0,1
+CUST1080,"varma, aishwarya",Female,33.0,Bengaluru,03/10/2026,Premium,Month-to-month,856.85,7,5997.95,2,Debit Card,False,3.0,1
+CUST1158,"Thomas, Nisha",Female,18.0,bengaluru,02/09/2024,Basic,Month-to-month,282.31,33,9316.23,4,Cash,False,3.0,1
+CUST1423,"Reddy, Nisha",Female,66.0,Chennai,09/12/2024,Standard,Two year,547.08,25,13677.0,1,Debit Card,True,1.0,1
+CUST1422,"  Joseph, Pooja ",Female,53.0,  Thiruvananthapuram ,04/04/2024,Basic,One year,333.54,31,10339.74,0,Net Banking,False,5.0,0
+CUST1308,"  Joseph, Rohan ",Male,,Chennai,06/07/2022,Basic,Month-to-month,281.12,53,14899.36,1,Debit Card,,4.0,0
+CUST1682,"  Joseph, Anjali ",Female,47.0,Thrissur,09/26/2021,Standard,One year,505.75,62,31356.5,3,UPI,False,3.0,0
+CUST1883,"kumar, hari",Male,46.0,KOLLAM,08/11/2026,Standard,Month-to-month,614.95,2,1229.9,1,Credit Card,False,,1
+CUST1669,"  Nair, Rahul ",Male,40.0,Kollam,09/29/2022,Standard,Two year,564.21,49,27646.29,1,Credit Card,False,1.0,0
+CUST1878,"GUPTA, POOJA",Female,67.0,  Bengaluru ,03/08/2021,Premium,Month-to-month,825.13,68,56108.84,1,UPI,True,2.0,0
+CUST1945,"PILLAI, ADITYA",,32.0,KOLLAM,03/03/2024,Basic,One year,239.42,32,7661.44,2,UPI,False,1.0,0
+CUST1630,"Nair, Sruthi",Female,40.0,THRISSUR,07/27/2023,Standard,Month-to-month,465.93,39,18171.27,1,Net Banking,False,2.0,1
+CUST1694,"  PATEL, SANJAY ",Male,22.0,  Thiruvananthapuram ,08/22/2026,Basic,One year,282.24,2,564.48,0,Credit Card,False,5.0,0
+CUST1896,"Thomas, Nisha",Female,73.0,Kochi,08/28/2022,Standard,Month-to-month,511.92,50,25596.0,1,Debit Card,True,1.0,1
+CUST1351,"Thomas, Vivek",Male,25.0,thiruvananthapuram,02/19/2026,Basic,Two year,337.57,8,2700.56,0,Debit Card,False,3.0,0
+CUST1179,"Menon, Sneha",Female,47.0,KOCHI,08/11/2024,Basic,Month-to-month,253.82,27,6853.14,2,Credit Card,False,3.0,1
+CUST1518,"Varma, Arjun",Male,69.0,Kochi,01/02/2023,Basic,One year,282.5,46,12995.0,1,UPI,True,5.0,0
+CUST1270,"Das, Anand",Male,43.0,chennai,02/07/2025,Premium,Month-to-month,834.68,21,17528.28,3,,False,3.0,1
+CUST1232,"  Rao, Rahul ",Male,35.0,  kozhikode ,03/03/2024,Basic,Two year,384.26,32,12296.32,0,UPI,False,,0
+CUST1122,"Gupta, Sruthi",Female,44.0,  KOLLAM ,11/13/2022,Premium,One year,747.89,48,35898.72,2,Credit Card,False,2.0,0
+CUST1523,"Reddy, Aishwarya",Female,51.0,Chennai,03/07/2024,Basic,Month-to-month,289.37,32,9259.84,4,Credit Card,False,2.0,1
+CUST1657,"SHARMA, PRIYA",Female,53.0,Kochi,11/26/2021,Standard,Month-to-month,476.43,60,28585.8,0,Debit Card,False,1.0,0
+CUST1754,"REDDY, ANJALI",Female,69.0,Bengaluru,03/17/2023,Basic,Month-to-month,276.68,44,12173.92,3,UPI,True,1.0,1
+CUST1881,"KUMAR, PRIYA",Female,58.0,THIRUVANANTHAPURAM,11/11/2022,Basic,Two year,231.02,48,11088.96,1,UPI,False,4.0,0
+CUST1956,"  Das, Anand ",Male,61.0,Kochi,03/12/2023,Basic,One year,233.59,44,10277.96,1,UPI,True,4.0,0
+CUST1679,"Krishnan, Lakshmi",Female,69.0,Bengaluru,11/23/2021,Premium,One year,732.97,60,43978.2,0,UPI,True,4.0,1
+CUST1504,"Joseph, Nikhil",,19.0,Kozhikode,12/17/2024,Standard,One year,454.19,22,9992.18,1,UPI,False,,0
+CUST1755,"Pillai, Rajesh",Male,36.0,Kochi,06/06/2021,Premium,Month-to-month,838.41,65,54496.65,5,Net Banking,False,5.0,0
+CUST1915,"Gupta, Vishnu",Male,49.0,Bengaluru,07/16/2025,Premium,Month-to-month,809.45,15,12141.75,0,Debit Card,False,3.0,1
+CUST1172,"pillai, sruthi",Female,50.0,Thiruvananthapuram,09/30/2025,Standard,One year,495.69,13,6443.97,1,UPI,False,1.0,1
+CUST1330,"Krishnan, Pooja",Female,58.0,Kollam,08/31/2022,Basic,Month-to-month,314.91,50,15745.5,1,Net Banking,False,5.0,0
+CUST1901,"Patel, Arjun",Male,51.0,Thrissur,04/27/2023,Standard,Two year,540.69,42,22708.98,0,Net Banking,False,5.0,0
+CUST1846,"Gupta, Manoj",Male,44.0,bengaluru,02/06/2021,Standard,Two year,467.71,69,32271.99,2,Debit Card,False,5.0,0
+CUST1220,"joseph, rohan",,46.0,  Thrissur ,03/20/2022,Basic,Month-to-month,361.19,56,20226.64,4,Credit Card,False,2.0,1
+CUST1459,"REDDY, ROHAN",Male,50.0,THIRUVANANTHAPURAM,02/06/2022,Standard,One year,628.34,57,35815.38,2,Debit Card,False,5.0,0
+CUST1015,"  Das, Divya ",Female,20.0,Bengaluru,07/21/2021,Premium,Month-to-month,865.56,64,55395.84,2,Net Banking,False,5.0,0
+CUST1256,"JOSEPH, MEERA",Female,39.0,thiruvananthapuram,06/09/2022,Basic,One year,333.16,53,17657.48,1,Net Banking,False,3.0,0
+CUST1905,"Das, Meera",Female,24.0,kozhikode,10/02/2021,Basic,Month-to-month,314.93,61,19210.73,1,Debit Card,False,3.0,0
+CUST1553,"Joseph, Vivek",Male,40.0,KOLLAM,03/20/2024,Basic,One year,272.58,31,8449.98,4,Cash,False,1.0,0
+CUST1305,"Joseph, Vivek",Male,56.0,kochi,08/26/2025,Standard,Month-to-month,444.32,14,6220.48,0,Net Banking,False,1.0,1
+CUST1259,"Das, Kavya",Female,57.0,Kochi,12/12/2023,Basic,One year,269.59,35,9435.65,0,Net Banking,False,,0
+CUST1526,"Kumar, Sruthi",Female,72.0,,03/13/2023,Standard,Two year,477.75,44,21021.0,0,Net Banking,True,3.0,0
+CUST1798,"DAS, ARUN",Male,47.0,KOZHIKODE,01/11/2021,Basic,Month-to-month,301.24,70,21086.8,1,UPI,False,2.0,1
+CUST1854,"  THOMAS, SANJAY ",Male,47.0,BENGALURU,06/03/2025,Basic,Month-to-month,330.22,17,5613.74,1,Credit Card,False,,0
+CUST1453,"Iyer, Vivek",Male,19.0,Thrissur,05/24/2024,Standard,Two year,530.07,29,15372.03,3,Debit Card,False,2.0,1
+CUST1367,"Rao, Vishnu",,64.0,Thiruvananthapuram,08/14/2022,Standard,One year,566.17,51,28874.67,0,,True,5.0,0
+CUST1452,"Iyer, Anand",Male,36.0,Chennai,10/04/2021,Basic,Month-to-month,223.84,61,13654.24,1,Cash,False,4.0,0
+CUST1407,"Gupta, Rahul",,24.0,Bengaluru,05/22/2022,Standard,One year,564.6,54,30488.4,0,Debit Card,False,5.0,0
+CUST1147,"Patel, Rohan",Male,52.0,Thiruvananthapuram,08/12/2021,Standard,Month-to-month,553.05,63,34842.15,1,UPI,False,3.0,1
+CUST1877,"PATEL, DEEPA",Female,21.0,Kochi,12/25/2022,Standard,One year,537.13,46,24707.98,0,UPI,False,4.0,0
+CUST1360,"Menon, Gayathri",Female,51.0,KOLLAM,06/23/2021,Standard,Month-to-month,502.83,65,32683.95,0,UPI,False,4.0,0
+CUST1389,"Iyer, Arun",Male,44.0,thiruvananthapuram,06/10/2023,Basic,One year,339.3,41,13911.3,1,Debit Card,False,4.0,0
+CUST1051,"Gupta, Vivek",Male,74.0,Kozhikode,12/29/2022,Basic,One year,257.55,46,11847.3,0,Credit Card,True,3.0,0
+CUST1893,"Iyer, Priya",Female,59.0,Thrissur,08/07/2025,Basic,Month-to-month,344.78,15,5171.7,2,UPI,False,4.0,1
+CUST1324,"  Patel, Asha ",Female,36.0,Thrissur,02/03/2025,Standard,Two year,536.33,21,11262.93,2,UPI,False,3.0,0
+CUST1022,"Thomas, Vivek",Male,18.0,,07/19/2021,Basic,Two year,315.88,64,20216.32,1,Cash,False,3.0,0
+CUST1577,"Thomas, Aishwarya",Female,61.0,Kozhikode,12/17/2025,Basic,Month-to-month,352.46,10,3524.6,2,Cash,True,2.0,1
+CUST1822,"Reddy, Arjun",Male,31.0,Kozhikode,01/15/2023,Basic,One year,330.22,46,15190.12,1,UPI,False,1.0,0
+CUST1411,"  Iyer, Sanjay ",Male,46.0,  Kollam ,05/24/2022,Standard,Month-to-month,460.58,54,24871.32,1,Credit Card,False,4.0,0
+CUST1209,"Rao, Aishwarya",Female,59.0,Thrissur,12/21/2024,Standard,Two year,503.05,22,11067.1,2,Net Banking,False,2.0,0
+CUST1285,"Menon, Sneha",Female,29.0,Chennai,08/14/2023,Premium,Month-to-month,781.79,39,30489.81,0,Net Banking,False,4.0,0
+CUST1142,"kumar, arjun",Male,19.0,Bengaluru,09/25/2025,Standard,Month-to-month,459.26,13,5970.38,0,Net Banking,False,4.0,0
+CUST1050,"  Das, Aishwarya ",Female,26.0,Bengaluru,07/06/2022,Premium,Month-to-month,719.34,52,37405.68,1,Debit Card,False,2.0,1
+CUST1166,"Reddy, Rajesh",Male,31.0,Kochi,12/05/2021,Standard,One year,416.32,59,24562.88,3,UPI,False,5.0,0
+CUST1625,"das, aditya",Male,37.0,KOCHI,09/11/2026,Basic,Month-to-month,258.93,1,258.93,2,Net Banking,False,3.0,1
+CUST1531,"Pillai, Arun",Male,,THIRUVANANTHAPURAM,06/10/2021,Basic,Month-to-month,224.04,65,14562.6,1,Net Banking,,5.0,0
+CUST1081,"Rao, Rohan",Male,68.0,  Bengaluru ,11/17/2023,Premium,One year,857.5,35,30012.5,3,Debit Card,True,5.0,0
+CUST1718,"  Krishnan, Arun ",Male,30.0,chennai,02/11/2024,Standard,Month-to-month,497.69,33,16423.77,1,Net Banking,False,4.0,0
+CUST1706,"Gupta, Nikhil",Male,44.0,Kochi,12/25/2024,Basic,Month-to-month,289.05,22,6359.1,0,UPI,False,1.0,0
+CUST1908,"  Thomas, Sanjay ",Male,42.0,Bengaluru,06/19/2021,Standard,Month-to-month,496.54,65,32275.1,1,Cash,False,3.0,0
+CUST1066,"Joseph, Gayathri",Female,61.0,Bengaluru,12/23/2021,Standard,Month-to-month,453.09,59,26732.31,1,Net Banking,True,4.0,1
+CUST1328,"RAO, SANJAY",Male,71.0,Chennai,05/09/2022,Basic,Two year,296.19,54,15994.26,3,UPI,True,4.0,0
+CUST1660,"Menon, Arjun",Male,60.0,Kozhikode,07/16/2024,Basic,Month-to-month,317.41,27,8570.07,0,Cash,True,1.0,1
+CUST1284,"Gupta, Hari",Male,51.0,Kozhikode,10/04/2023,Premium,Month-to-month,775.94,37,28709.78,0,Net Banking,False,1.0,1
+CUST1775,"  Krishnan, Meera ",Female,33.0,Kochi,12/01/2022,Basic,Month-to-month,288.68,47,13567.96,1,Debit Card,False,2.0,0
+CUST1283,"Patel, Nikhil",Male,64.0,Kochi,07/01/2024,Basic,Month-to-month,341.39,28,9558.92,3,UPI,True,4.0,0
+CUST1426,"reddy, divya",Female,22.0,Kozhikode,07/24/2021,Premium,One year,742.07,64,47492.48,1,UPI,False,4.0,0
+CUST1751,"joseph, rahul",Male,,Kochi,06/28/2026,Basic,Month-to-month,273.9,4,1095.6,3,Credit Card,,2.0,1
+CUST1064,"varma, nikhil",Male,35.0,chennai,11/27/2021,Basic,Two year,376.35,59,22204.65,3,Cash,False,5.0,0
+CUST1651,"VARMA, DEEPA",Female,49.0,Kozhikode,07/09/2023,Basic,Two year,241.68,40,9667.2,2,Cash,False,,0
+CUST1264,"Nair, Deepa",Female,53.0,  Kochi ,10/11/2025,Standard,One year,517.08,12,6204.96,0,Cash,False,3.0,0
+CUST1471,"gupta, priya",Female,73.0,Kochi,07/14/2021,Premium,Two year,800.67,64,51242.88,2,UPI,True,5.0,0
+CUST1473,"PILLAI, SANJAY",Male,18.0,Kochi,05/03/2024,Standard,Month-to-month,442.55,30,13276.5,0,Net Banking,False,3.0,1
+CUST1508,"REDDY, ARUN",Male,45.0,kochi,12/06/2024,Standard,Two year,462.2,23,10630.6,0,UPI,False,4.0,0
+CUST1020,"Thomas, Asha",Female,61.0,  KOZHIKODE ,11/17/2024,Premium,Month-to-month,778.11,23,17896.53,0,Cash,True,2.0,1
+CUST1375,"Gupta, Sanjay",Male,68.0,  Kollam ,03/29/2025,Basic,One year,317.76,19,6037.44,0,UPI,True,4.0,1
+CUST1773,"Joseph, Nisha",Female,42.0,  Bengaluru ,09/26/2022,Premium,One year,799.22,49,39161.78,2,Cash,False,3.0,0
+CUST1700,"Nair, Nisha",,37.0,  Kochi ,01/08/2022,Basic,Month-to-month,328.16,58,19033.28,3,Cash,False,1.0,1
+CUST1296,"Kumar, Priya",Female,71.0,Thrissur,11/06/2025,Standard,One year,475.92,11,5235.12,3,Debit Card,True,1.0,1
+CUST1562,"Joseph, Anand",Male,21.0,KOCHI,05/29/2024,Basic,Two year,283.69,29,8227.01,0,Debit Card,False,4.0,0
+CUST1804,"das, asha",Female,58.0,Kochi,05/04/2023,Basic,One year,282.71,42,11873.82,1,UPI,False,2.0,0
+CUST1261,"PILLAI, VIVEK",Male,56.0,Thiruvananthapuram,06/04/2021,Premium,Month-to-month,785.99,65,51089.35,2,Net Banking,False,5.0,0
+CUST1656,"  Das, Priya ",Female,59.0,Chennai,12/08/2024,Standard,Month-to-month,464.54,23,10684.42,4,Net Banking,False,5.0,1
+CUST1500,"GUPTA, ARJUN",Male,28.0,thrissur,04/24/2025,Standard,Month-to-month,471.56,18,8488.08,1,Debit Card,False,,0
+CUST1321,"Reddy, Aditya",Male,36.0,Thrissur,03/05/2023,Basic,Month-to-month,332.25,44,14619.0,1,Credit Card,False,4.0,0
+CUST1623,"varma, vivek",Male,34.0,thiruvananthapuram,05/30/2023,Basic,One year,238.26,41,9768.66,1,UPI,False,,0
+CUST1826,"  Patel, Sneha ",Female,42.0,Kochi,03/28/2022,Standard,One year,523.79,55,28808.45,3,Net Banking,False,5.0,0
+CUST1830,"Reddy, Vishnu",Male,64.0,Kochi,06/16/2025,Premium,Month-to-month,776.9,16,12430.4,3,UPI,True,4.0,1
+CUST1188,"Patel, Vishnu",Male,74.0,kozhikode,09/07/2026,Basic,One year,218.54,1,218.54,3,Debit Card,True,4.0,1
+CUST1251,"Sharma, Kiran",Male,69.0,Kozhikode,09/10/2026,Standard,Month-to-month,548.33,1,548.33,3,Net Banking,True,2.0,1
+CUST1071,"Gupta, Rajesh",Male,27.0,  Kochi ,09/09/2026,Basic,Month-to-month,317.44,1,317.44,2,Cash,False,5.0,1
+CUST1437,"  Reddy, Anjali ",Female,53.0,Thrissur,06/11/2024,Basic,One year,266.31,29,7722.99,2,Debit Card,False,1.0,1
+CUST1372,"Sharma, Hari",Male,19.0,Kochi,03/24/2024,Standard,Month-to-month,548.33,31,16998.23,3,Net Banking,False,,1
+CUST1805,"Patel, Deepa",Female,57.0,KOCHI,02/23/2025,Standard,Month-to-month,495.69,20,9913.8,1,Net Banking,False,4.0,1
+CUST1334,"Das, Arun",Male,72.0,THIRUVANANTHAPURAM,09/30/2024,Basic,Month-to-month,257.81,25,6445.25,0,UPI,True,2.0,0
+CUST1357,"  Krishnan, Deepa ",Female,20.0,Kollam,12/25/2021,Basic,Month-to-month,261.26,59,15414.34,1,Cash,False,1.0,1
+CUST1626,"  Sharma, Rohan ",Male,23.0,Kozhikode,11/23/2023,Premium,Month-to-month,791.15,35,27690.25,1,Debit Card,False,5.0,1
+CUST1938,"KRISHNAN, HARI",Male,64.0,Thiruvananthapuram,12/07/2020,Basic,Month-to-month,248.47,71,17641.37,0,Net Banking,True,2.0,0
+CUST1756,"Patel, Gayathri",Female,59.0,KOCHI,08/21/2022,Basic,Month-to-month,340.05,51,17342.55,1,Debit Card,False,1.0,0
+CUST1384,"Menon, Vivek",,,Chennai,08/16/2026,Basic,Month-to-month,393.31,2,786.62,0,UPI,,3.0,0
+CUST1578,"Reddy, Pooja",Female,31.0,Kochi,05/07/2026,Basic,One year,271.73,5,1358.65,1,Debit Card,False,3.0,0
+CUST1734,"Nair, Anand",Male,57.0,Kochi,07/04/2022,Premium,One year,789.76,52,41067.52,4,UPI,False,5.0,0
+CUST1731,"DAS, ADITYA",Male,38.0,Kochi,01/02/2023,Basic,Month-to-month,284.22,46,13074.12,2,Debit Card,False,5.0,0
+CUST1929,"Thomas, Kavya",Female,23.0,Kochi,12/23/2022,Standard,Month-to-month,501.08,46,23049.68,1,UPI,False,4.0,0
+CUST1487,"  Varma, Priya ",Female,,  Kollam ,12/24/2024,Basic,Month-to-month,260.41,22,5729.02,0,Credit Card,,,0
+CUST1681,"  Patel, Rahul ",Male,58.0,Kochi,08/01/2023,Standard,One year,457.47,39,17841.33,3,UPI,False,2.0,0
+CUST1395,"Varma, Deepa",Female,25.0,,05/27/2026,Premium,Month-to-month,763.41,5,3817.05,1,UPI,False,5.0,0
+CUST1339,"Gupta, Aishwarya",Female,66.0,Thiruvananthapuram,02/03/2021,Premium,One year,837.11,69,57760.59,2,Cash,True,5.0,0
+CUST1724,"Joseph, Divya",Female,39.0,Kochi,05/05/2021,Premium,Month-to-month,780.78,66,51531.48,3,Debit Card,False,2.0,1
+CUST1966,"Pillai, Kavya",Female,,KOCHI,09/19/2021,Standard,Month-to-month,466.88,62,28946.56,2,Cash,,2.0,0
+CUST1218,"Reddy, Nikhil",Male,35.0,Chennai,05/04/2021,Basic,Month-to-month,197.65,66,13044.9,0,,False,5.0,0
+CUST1239,"Sharma, Kavya",,33.0,Kollam,09/13/2026,Premium,Month-to-month,826.54,1,826.54,1,UPI,False,3.0,1
+CUST1525,"Pillai, Kiran",Male,69.0,  Chennai ,02/20/2021,Basic,Two year,306.42,69,21142.98,2,Credit Card,True,1.0,0
+CUST1900,"Joseph, Manoj",Male,74.0,bengaluru,08/07/2024,Basic,Month-to-month,322.16,27,8698.32,2,Debit Card,True,1.0,1
+CUST1192,"Kumar, Lakshmi",Female,62.0,Kochi,12/22/2025,Standard,Month-to-month,412.84,10,4128.4,1,Net Banking,True,1.0,1
+CUST1485,"Rao, Sanjay",Male,21.0,  Kochi ,04/18/2025,Standard,Two year,543.15,18,9776.7,2,UPI,False,2.0,1
+CUST1191,"Kumar, Deepa",Female,37.0,Kozhikode,03/22/2021,Basic,Two year,306.77,68,20860.36,3,UPI,False,4.0,0
+CUST1454,"Nair, Sruthi",Female,32.0,kochi,12/03/2021,Premium,Month-to-month,798.07,59,47086.13,2,UPI,False,5.0,0
+CUST1742,"KUMAR, SNEHA",Female,39.0,Kollam,03/08/2023,Premium,Month-to-month,757.89,44,33347.16,2,Net Banking,False,5.0,1
+CUST1948,"  KRISHNAN, POOJA ",Female,34.0,Kozhikode,01/30/2022,Basic,Month-to-month,279.22,57,15915.54,1,Credit Card,False,1.0,0
+CUST1132,"  SHARMA, ARJUN ",Male,58.0,Kozhikode,06/26/2021,Basic,Two year,334.76,65,21759.4,1,Net Banking,False,3.0,0
+CUST1365,"Joseph, Deepa",Female,51.0,Thiruvananthapuram,10/26/2023,Basic,Two year,307.03,36,11053.08,1,UPI,False,2.0,0
+CUST1252,"VARMA, ANAND",Male,74.0,KOLLAM,03/18/2026,Premium,One year,752.86,7,5270.02,0,Cash,True,,1
+CUST1675,"Varma, Gayathri",Female,54.0,Kozhikode,10/07/2022,Standard,One year,572.53,49,28053.97,0,Net Banking,False,2.0,0
+CUST1732,"Reddy, Divya",Female,34.0,Thrissur,09/16/2021,Basic,Month-to-month,317.53,62,19686.86,2,Credit Card,False,1.0,0
+CUST1263,"Iyer, Divya",Female,21.0,Kochi,06/05/2026,Basic,Two year,317.7,4,1270.8,0,Credit Card,False,,0
+CUST1070,"  Gupta, Sneha ",Female,46.0,  bengaluru ,11/17/2022,Standard,Month-to-month,560.12,48,26885.76,1,Cash,False,4.0,0
+CUST1272,"  Sharma, Aditya ",Male,45.0,thrissur,04/29/2026,Basic,Two year,316.14,6,1896.84,3,Credit Card,False,3.0,0
+CUST1973,"Varma, Rohan",Male,52.0,Kochi,03/06/2026,Basic,Month-to-month,343.09,7,2401.63,2,UPI,False,5.0,0
+CUST1327,"Pillai, Anand",Male,66.0,  THIRUVANANTHAPURAM ,06/10/2026,Basic,One year,171.19,4,684.76,2,Credit Card,True,1.0,1
+CUST1115,"  Rao, Gayathri ",Female,26.0,Thrissur,06/29/2022,Premium,Two year,806.58,52,41942.16,3,Debit Card,False,,1
+CUST1323,"KUMAR, POOJA",Female,68.0,Kochi,06/11/2025,Premium,Two year,786.87,16,12589.92,1,Cash,True,5.0,0
+CUST1968,"Joseph, Revathi",Female,74.0,Chennai,08/25/2023,Basic,Two year,379.89,38,14435.82,3,Net Banking,True,2.0,0
+CUST1667,"Varma, Nisha",Female,73.0,  Kollam ,12/24/2023,Basic,One year,322.91,34,10978.94,5,Debit Card,True,1.0,1
+CUST1515,"Varma, Vivek",Male,68.0,Kozhikode,06/28/2026,Standard,One year,500.68,4,2002.72,0,UPI,True,3.0,0
+CUST1723,"Joseph, Nikhil",Male,69.0,KOCHI,08/19/2026,Basic,One year,287.29,2,574.58,1,Credit Card,True,5.0,1
+CUST1624,"  Pillai, Kavya ",Female,22.0,Chennai,03/11/2023,Basic,Month-to-month,380.6,44,16746.4,1,Debit Card,False,2.0,1
+CUST1778,"Joseph, Rajesh",Male,43.0,THIRUVANANTHAPURAM,04/08/2022,Basic,Two year,324.42,55,17843.1,0,Net Banking,False,4.0,0
+CUST1442,"KRISHNAN, VIVEK",Male,19.0,kochi,05/04/2025,Standard,Month-to-month,577.97,18,10403.46,0,Credit Card,False,2.0,1
+CUST1455,"Menon, Deepa",Female,33.0,Kozhikode,08/02/2026,Standard,Month-to-month,479.52,3,1438.56,3,UPI,False,4.0,1
+CUST1565,"THOMAS, HARI",Male,53.0,Bengaluru,07/19/2023,Premium,Month-to-month,781.53,40,31261.2,2,Credit Card,False,4.0,1
+CUST1449,"JOSEPH, SURESH",Male,42.0,  Thiruvananthapuram ,01/26/2022,Standard,One year,505.91,57,28836.87,2,Credit Card,False,5.0,0
+CUST1613,"  Gupta, Sanjay ",Male,47.0,Kozhikode,08/28/2025,Basic,Month-to-month,325.16,14,4552.24,1,UPI,False,5.0,0
+CUST1278,"Gupta, Vishnu",Male,21.0,Bengaluru,01/02/2026,Standard,Two year,432.26,10,4322.6,2,Credit Card,False,2.0,1
+CUST1790,"  kumar, manoj ",Male,23.0,,11/17/2020,Standard,Two year,457.23,72,32920.56,1,UPI,False,3.0,0
+CUST1652,"GUPTA, RAHUL",Male,59.0,Kollam,07/14/2026,Standard,Two year,453.29,3,1359.87,3,Debit Card,False,2.0,1
+CUST1002,"Menon, Deepa",Female,21.0,KOCHI,11/07/2021,Standard,Month-to-month,539.51,60,32370.6,2,Cash,False,2.0,1
+CUST1229,"Sharma, Rohan",Male,74.0,Bengaluru,07/05/2025,Premium,One year,776.05,16,12416.8,0,Cash,True,,1
+CUST1668,"Reddy, Asha",Female,33.0,Kozhikode,07/09/2023,Standard,One year,485.05,40,19402.0,2,Debit Card,False,3.0,0
+CUST1933,"Iyer, Divya",Female,48.0,Thiruvananthapuram,05/14/2026,Basic,Two year,331.41,5,1657.05,2,Net Banking,False,,1
+CUST1619,"Das, Sanjay",Male,62.0,Kollam,07/11/2024,Premium,One year,737.81,28,20658.68,4,,True,1.0,1
+CUST1861,"Menon, Sneha",Female,,  Kozhikode ,06/13/2021,Basic,Month-to-month,363.77,65,23645.05,1,Debit Card,,4.0,0
+CUST1199,"  NAIR, MEERA ",Female,40.0,Kollam,04/16/2026,Standard,Month-to-month,455.12,6,2730.72,2,UPI,False,1.0,0
+CUST1371,"Reddy, Priya",Female,38.0,,10/02/2023,Premium,Month-to-month,843.36,37,31204.32,3,UPI,False,2.0,1
+CUST1863,"Pillai, Priya",,59.0,Chennai,02/07/2022,Standard,One year,527.35,57,30058.95,0,Credit Card,False,5.0,0
+CUST1765,"  Gupta, Asha ",Female,40.0,Kozhikode,04/10/2023,Basic,Month-to-month,322.54,43,13869.22,2,UPI,False,1.0,1
+CUST1065,"Reddy, Arun",Male,58.0,Bengaluru,04/17/2024,Premium,Month-to-month,742.33,30,22269.9,2,UPI,False,,1
+CUST1472,"Kumar, Rahul",,,Kozhikode,04/28/2025,Basic,Month-to-month,355.65,18,6401.7,0,Credit Card,,4.0,1
+CUST1040,"Gupta, Hari",Male,21.0,Bengaluru,07/13/2025,Standard,Month-to-month,432.04,15,6480.6,1,Net Banking,False,1.0,1
+CUST1746,"Gupta, Pooja",Female,25.0,Bengaluru,10/12/2022,Standard,One year,494.32,49,24221.68,3,Credit Card,False,2.0,1
+CUST1480,"Rao, Hari",Male,34.0,  Kochi ,02/14/2026,Standard,Month-to-month,496.05,8,3968.4,0,Credit Card,False,2.0,1
+CUST1614,"Iyer, Sruthi",Female,,Bengaluru,01/13/2024,Basic,Month-to-month,245.83,34,8358.22,1,Net Banking,,5.0,0
+CUST1318,"Pillai, Pooja",Female,32.0,  THRISSUR ,03/23/2023,Standard,Month-to-month,506.01,43,21758.43,1,UPI,False,1.0,0
+CUST1952,"Krishnan, Asha",Female,58.0,thrissur,05/26/2025,Premium,Month-to-month,750.95,17,12766.15,1,Credit Card,False,,1
+CUST1874,"Reddy, Sruthi",Female,68.0,Kozhikode,05/13/2021,Standard,Month-to-month,477.12,66,31489.92,3,Credit Card,True,5.0,0
+CUST1273,"Thomas, Asha",Female,24.0,bengaluru,02/17/2022,Basic,One year,341.04,57,19439.28,2,Credit Card,False,5.0,0
+CUST1815,"Patel, Revathi",Female,64.0,Kozhikode,04/01/2024,Basic,Month-to-month,328.25,31,10175.75,1,UPI,True,2.0,1
+CUST1910,"VARMA, ASHA",Female,19.0,thiruvananthapuram,10/23/2023,Premium,Month-to-month,777.77,36,27999.72,2,Debit Card,False,4.0,1
+CUST1489,"Nair, Gayathri",Female,23.0,Chennai,03/19/2024,Basic,One year,292.12,31,9055.72,2,Cash,False,4.0,0
+CUST1761,"Sharma, Kavya",,21.0,BENGALURU,10/31/2025,Premium,Month-to-month,844.72,12,10136.64,1,Debit Card,False,3.0,1
+CUST1177,"Sharma, Rohan",Male,67.0,KOZHIKODE,08/27/2024,Premium,One year,787.2,26,20467.2,3,Cash,True,1.0,0
+CUST1300,"  Iyer, Vishnu ",Male,60.0,Kochi,02/15/2021,Standard,One year,450.72,69,31099.68,3,Credit Card,True,3.0,0
+CUST1037,"DAS, DIVYA",Female,30.0,Kozhikode,08/01/2023,Standard,Month-to-month,526.98,39,20552.22,1,Credit Card,False,5.0,0
+CUST1852,"Menon, Meera",Female,37.0,THRISSUR,04/14/2021,Standard,Month-to-month,476.33,67,31914.11,1,UPI,False,3.0,0
+CUST1202,"Pillai, Vivek",Male,66.0,Kozhikode,10/12/2024,Basic,Month-to-month,281.07,24,6745.68,3,Cash,True,3.0,1
+CUST1236,"Reddy, Lakshmi",Female,71.0,Thiruvananthapuram,01/31/2021,Basic,Two year,320.01,69,22080.69,0,Cash,True,2.0,0
+CUST1149,"Das, Arjun",Male,42.0,Bengaluru,10/28/2022,Standard,Month-to-month,452.04,48,21697.92,4,Cash,False,2.0,1
+CUST1217,"  Iyer, Rahul ",Male,24.0,Bengaluru,07/05/2024,Standard,One year,473.6,28,13260.8,2,UPI,False,4.0,0
+CUST1677,"Iyer, Suresh",Male,74.0,CHENNAI,07/09/2022,Premium,One year,742.75,52,38623.0,3,UPI,True,3.0,0
+CUST1403,"Nair, Aishwarya",Female,53.0,Kozhikode,11/19/2022,Standard,Two year,499.4,48,23971.2,3,Debit Card,False,5.0,0
+CUST1965,"Pillai, Revathi",Female,33.0,Kochi,01/29/2023,Premium,Month-to-month,866.97,45,39013.65,1,UPI,False,2.0,1
+CUST1770,"Iyer, Sruthi",Female,59.0,  Chennai ,03/18/2026,Basic,Month-to-month,303.93,7,2127.51,2,Net Banking,False,4.0,1
+CUST1408,"sharma, lakshmi",Female,37.0,KOZHIKODE,02/14/2024,Standard,Two year,585.61,33,19325.13,2,Credit Card,False,,0
+CUST1302,"Menon, Sanjay",,51.0,Thiruvananthapuram,11/26/2021,Premium,Month-to-month,842.05,60,50523.0,1,Debit Card,False,2.0,0
+CUST1860,"Krishnan, Revathi",Female,57.0,Kochi,08/25/2022,Standard,Month-to-month,563.68,50,28184.0,1,Cash,False,,0
+CUST1920,"Reddy, Revathi",Female,34.0,Thiruvananthapuram,03/23/2025,Standard,Month-to-month,4999.0,19,94981.0,1,UPI,False,4.0,0
+CUST1671,"Varma, Gayathri",Female,27.0,Thrissur,11/22/2023,Basic,Month-to-month,309.49,35,10832.15,3,UPI,False,3.0,1
+CUST1928,"Varma, Vishnu",Male,56.0,Kochi,07/13/2021,Basic,Month-to-month,317.39,64,20312.96,1,UPI,False,5.0,0
+CUST1388,"Iyer, Divya",Female,39.0,Chennai,02/05/2025,Basic,Month-to-month,284.39,21,5972.19,2,Cash,False,2.0,1
+CUST1418,"Patel, Kiran",Male,42.0,Thrissur,12/24/2023,Standard,Month-to-month,368.47,34,12527.98,2,UPI,False,2.0,1
+CUST1387,"  Joseph, Anjali ",Female,64.0,Bengaluru,08/18/2022,Basic,One year,346.63,51,17678.13,2,Credit Card,True,5.0,0
+CUST1886,"Sharma, Arun",Male,34.0,  Thiruvananthapuram ,05/25/2022,Basic,Month-to-month,315.98,54,17062.92,0,UPI,False,2.0,0
+CUST1390,"Nair, Sneha",,19.0,Kochi,07/24/2026,Basic,One year,232.29,3,696.87,2,Cash,False,3.0,1
+CUST1649,"Sharma, Deepa",Female,50.0,Kollam,10/07/2021,Standard,One year,507.6,61,30963.6,1,Debit Card,False,4.0,0
+CUST1352,"Gupta, Rajesh",Male,37.0,  thiruvananthapuram ,03/27/2024,Premium,Two year,727.31,31,22546.61,2,Cash,False,4.0,0
+CUST1193,"VARMA, KIRAN",Male,31.0,KOZHIKODE,06/25/2023,Standard,Two year,507.29,40,20291.6,0,UPI,False,2.0,0
+CUST1235,"Gupta, Revathi",Female,,  Chennai ,08/12/2024,Standard,Month-to-month,456.15,27,12316.05,1,Debit Card,,4.0,1
+CUST1917,"Kumar, Nisha",Female,38.0,Kochi,06/25/2021,Basic,Month-to-month,290.73,65,18897.45,3,Debit Card,False,2.0,1
+CUST1838,"Patel, Sanjay",,58.0,Kozhikode,06/15/2026,Standard,Month-to-month,547.1,4,2188.4,2,Net Banking,False,1.0,1
+CUST1055,"Krishnan, Anand",Male,19.0,Bengaluru,01/12/2021,Basic,One year,343.11,70,24017.7,2,Credit Card,False,4.0,0
+CUST1466,"Rao, Hari",Male,30.0,Kollam,05/03/2024,Basic,Month-to-month,296.47,30,8894.1,4,Credit Card,False,2.0,0
+CUST1096,"pillai, arun",Male,20.0,Bengaluru,01/02/2025,Standard,Month-to-month,492.6,22,10837.2,2,Credit Card,False,1.0,1
+CUST1141,"Kumar, Rajesh",Male,57.0,Kochi,03/04/2026,Standard,Month-to-month,442.28,8,3538.24,1,UPI,False,4.0,1
+CUST1699,"Sharma, Vishnu",Male,72.0,  Kochi ,05/25/2025,Standard,Month-to-month,452.25,17,7688.25,2,Net Banking,True,1.0,1
+CUST1864,"Varma, Kavya",Female,72.0,Thrissur,01/13/2025,Standard,Month-to-month,589.08,21,12370.68,1,Debit Card,True,1.0,1
+CUST1544,"Iyer, Priya",Female,68.0,Kollam,08/04/2021,Standard,Month-to-month,533.77,63,33627.51,1,Net Banking,True,1.0,0
+CUST1571,"Patel, Nikhil",Male,46.0,Thrissur,10/01/2023,Premium,Two year,2999.0,37,110963.0,1,Cash,False,3.0,0
+CUST1120,"das, vishnu",Male,25.0,thrissur,12/12/2020,Basic,Month-to-month,330.22,71,23445.62,3,Cash,False,5.0,0
+CUST1600,"Kumar, Priya",Female,45.0,  Thiruvananthapuram ,03/05/2022,Premium,Month-to-month,786.67,56,44053.52,2,Debit Card,False,4.0,1
+CUST1567,"Reddy, Arun",Male,21.0,THRISSUR,08/03/2021,Standard,Month-to-month,449.13,63,28295.19,1,Cash,False,3.0,1
+CUST1062,"Rao, Rajesh",Male,42.0,CHENNAI,11/29/2024,Basic,Month-to-month,251.42,23,5782.66,1,Net Banking,False,2.0,1
+CUST1760,"Reddy, Arjun",Male,73.0,Chennai,03/06/2021,Basic,One year,322.96,68,21961.28,4,Credit Card,True,5.0,0
+CUST1452,"Iyer, Anand",Male,36.0,Chennai,10/04/2021,Basic,Month-to-month,223.84,61,13654.24,1,Cash,False,4.0,0
+CUST1414,"Krishnan, Hari",Male,42.0,,02/16/2024,Standard,Month-to-month,480.33,32,15370.56,2,UPI,False,1.0,1
+CUST1003,"Rao, Rohan",Male,36.0,Thrissur,11/24/2024,Standard,Month-to-month,513.02,23,11799.46,2,Net Banking,False,4.0,0
+CUST1058,"PATEL, NISHA",Female,31.0,THRISSUR,11/13/2023,Standard,One year,514.63,36,18526.68,1,Debit Card,False,1.0,1
+CUST1223,"patel, hari",Male,32.0,Kollam,11/28/2023,Basic,Two year,325.21,35,11382.35,0,UPI,False,3.0,0
+CUST1839,"VARMA, SNEHA",Female,51.0,Bengaluru,12/18/2024,Basic,One year,373.8,22,8223.6,2,Credit Card,False,5.0,0
+CUST1101,"Patel, Vishnu",Male,67.0,Kochi,05/07/2021,Basic,Month-to-month,327.8,66,21634.8,1,Cash,True,5.0,0
+CUST1867,"  reddy, divya ",Female,,  Kozhikode ,07/21/2024,Basic,Month-to-month,332.94,27,8989.38,0,Cash,,1.0,1
+CUST1221,"Patel, Manoj",Male,58.0,Kozhikode,02/19/2026,Basic,One year,257.83,8,2062.64,2,UPI,False,3.0,0
+CUST1465,"Menon, Aishwarya",Female,66.0,Kochi,11/18/2024,Basic,Month-to-month,248.57,23,5717.11,1,Net Banking,True,2.0,1
+CUST1004,"joseph, rohan",Male,33.0,Thrissur,05/07/2026,Premium,One year,805.64,5,4028.2,2,Credit Card,False,5.0,0
+CUST1052,"iyer, vivek",Male,28.0,Thiruvananthapuram,10/26/2024,Basic,Two year,275.99,24,6623.76,0,UPI,False,5.0,0
+CUST1017,"NAIR, VISHNU",Male,51.0,  Kochi ,11/27/2022,Basic,One year,288.46,47,13557.62,1,Credit Card,False,4.0,0
+CUST1902,"  Pillai, Hari ",Male,,  Kochi ,09/03/2026,Premium,One year,823.81,1,823.81,0,UPI,,3.0,0
+CUST1912,"Krishnan, Rajesh",Male,33.0,Thrissur,02/08/2024,Basic,One year,322.73,33,10650.09,3,UPI,False,1.0,1
+CUST1306,"thomas, arun",Male,46.0,Thrissur,04/16/2025,Basic,One year,288.43,18,5191.74,0,Credit Card,False,5.0,0
+CUST1664,"Nair, Divya",Female,24.0,Thrissur,08/04/2021,Basic,Month-to-month,351.38,63,22136.94,0,Credit Card,False,4.0,0
+CUST1155,"das, sneha",Female,61.0,Kochi,11/10/2025,Standard,Two year,3499.0,11,38489.0,2,Net Banking,True,3.0,0
+CUST1686,"NAIR, SURESH",Male,25.0,KOCHI,08/03/2023,Standard,One year,446.87,39,17427.93,1,Net Banking,False,3.0,0
+CUST1873,"Sharma, Rajesh",Male,69.0,Kochi,09/27/2025,Basic,One year,278.1,13,3615.3,3,Credit Card,True,4.0,0
+CUST1641,"Iyer, Gayathri",Female,55.0,Kozhikode,12/04/2020,Premium,Two year,760.18,71,53972.78,2,UPI,False,4.0,0
+CUST1248,"Varma, Gayathri",Female,53.0,thiruvananthapuram,07/30/2025,Standard,Month-to-month,459.35,15,6890.25,0,Cash,False,,1
+CUST1249,"Das, Rajesh",Male,18.0,Kochi,04/12/2021,Standard,Month-to-month,476.43,67,31920.81,1,UPI,False,5.0,0
+CUST1358,"KRISHNAN, SURESH",Male,23.0,  Thrissur ,02/21/2022,Basic,Two year,302.24,57,17227.68,2,Net Banking,False,1.0,0
+CUST1887,"Varma, Kiran",Male,52.0,KOCHI,04/08/2025,Basic,One year,328.1,19,6233.9,3,Debit Card,False,4.0,0
+CUST1430,"  Joseph, Kiran ",Male,39.0,  Kozhikode ,02/16/2023,Premium,Month-to-month,782.63,45,35218.35,2,Cash,False,3.0,0
+CUST1441,"  pillai, rajesh ",Male,40.0,Kochi,09/24/2026,Premium,Month-to-month,803.83,1,803.83,2,Net Banking,False,2.0,1
+CUST1818,"  Kumar, Gayathri ",Female,55.0,Bengaluru,12/29/2024,Premium,One year,861.8,22,18959.6,0,Cash,False,1.0,0
+CUST1850,"Gupta, Gayathri",Female,30.0,Kochi,07/26/2022,Standard,Month-to-month,499.46,51,25472.46,1,UPI,False,4.0,0
+CUST1030,"Joseph, Arun",Male,18.0,Kochi,09/03/2024,Basic,One year,328.91,26,8551.66,4,Cash,False,5.0,1
+CUST1281,"  Sharma, Sanjay ",Male,19.0,  Bengaluru ,05/28/2023,Basic,One year,192.95,41,7910.95,1,UPI,False,1.0,0
+CUST1676,"Thomas, Kavya",Female,37.0,KOZHIKODE,06/26/2021,Basic,One year,291.55,65,18950.75,0,Credit Card,False,5.0,0
+CUST1971,"JOSEPH, VIVEK",Male,53.0,Thiruvananthapuram,04/19/2023,Basic,Month-to-month,175.68,43,7554.24,1,Credit Card,False,1.0,1
+CUST1117,"Krishnan, Suresh",Male,67.0,Kochi,07/03/2022,Standard,Month-to-month,419.17,52,21796.84,1,Debit Card,True,1.0,0
+CUST1528,"JOSEPH, GAYATHRI",Female,55.0,Kollam,10/30/2024,Basic,One year,324.43,24,7786.32,0,UPI,False,5.0,0
+CUST1116,"Patel, Vishnu",Male,51.0,Thiruvananthapuram,02/12/2023,Basic,One year,338.97,45,15253.65,2,UPI,False,5.0,0
+CUST1707,"Kumar, Aishwarya",Female,41.0,Kochi,06/19/2022,Standard,Month-to-month,573.04,53,30371.12,0,Cash,False,5.0,0
+CUST1666,"Iyer, Asha",Female,63.0,Kochi,05/29/2025,Standard,Month-to-month,482.09,17,8195.53,1,UPI,True,5.0,0
+CUST1291,"Das, Manoj",Male,23.0,  Thiruvananthapuram ,05/12/2021,Basic,Two year,288.16,66,19018.56,1,Cash,False,2.0,0
+CUST1027,"menon, sruthi",Female,60.0,Kochi,11/25/2020,Basic,One year,248.87,72,17918.64,1,Credit Card,True,4.0,0
+CUST1381,"  Nair, Pooja ",Female,43.0,chennai,03/25/2024,Basic,One year,293.43,31,9096.33,1,Cash,False,4.0,0
+CUST1307,"NAIR, DIVYA",Female,47.0,THRISSUR,06/28/2025,Standard,One year,542.03,16,8672.48,1,Cash,False,3.0,0
+CUST1776,"Sharma, Vivek",Male,63.0,Kollam,11/19/2023,Basic,Month-to-month,215.36,35,7537.6,1,Credit Card,True,5.0,0
+CUST1596,"Iyer, Lakshmi",Female,24.0,Kozhikode,09/27/2025,Basic,One year,309.56,13,4024.28,3,Debit Card,False,1.0,0
+CUST1200,"  Rao, Anand ",Male,49.0,Bengaluru,09/12/2023,Basic,Month-to-month,328.47,38,12481.86,1,Net Banking,False,,0
+CUST1572,"Kumar, Manoj",Male,23.0,Kollam,03/28/2024,Basic,Two year,417.36,31,12938.16,1,UPI,False,2.0,0
+CUST1385,"Kumar, Suresh",,68.0,Kochi,06/13/2023,Standard,Month-to-month,508.35,41,20842.35,2,Credit Card,True,5.0,1
+CUST1714,"Joseph, Meera",Female,28.0,  Kozhikode ,02/21/2021,Basic,Month-to-month,298.59,69,20602.71,2,Debit Card,False,1.0,1
+CUST1662,"Joseph, Rajesh",Male,51.0,Bengaluru,03/11/2025,Standard,Two year,582.25,19,11062.75,0,Debit Card,False,5.0,0
+CUST1907,"  Pillai, Rahul ",Male,54.0,Thiruvananthapuram,05/15/2024,Premium,Two year,837.27,29,24280.83,1,Credit Card,False,4.0,0
+CUST1876,"Varma, Pooja",Female,54.0,Thrissur,02/27/2022,Standard,Two year,468.02,56,26209.12,1,Net Banking,False,5.0,0
+CUST1540,"RAO, ANJALI",Female,20.0,Kollam,05/07/2026,Premium,Month-to-month,777.03,5,3885.15,0,Debit Card,False,5.0,1
+CUST1314,"  KUMAR, RAHUL ",,62.0,Kollam,11/18/2023,Basic,Month-to-month,265.9,35,9306.5,0,Debit Card,True,3.0,0
+CUST1498,"Varma, Sruthi",Female,24.0,Thiruvananthapuram,06/28/2022,Standard,One year,529.57,52,27537.64,1,Credit Card,False,1.0,0
+CUST1280,"Iyer, Anand",Male,55.0,kochi,09/22/2026,Standard,Month-to-month,531.93,1,531.93,1,Cash,False,1.0,1
+CUST1955,"  Menon, Anjali ",Female,29.0,THIRUVANANTHAPURAM,10/23/2022,Standard,Month-to-month,535.07,48,25683.36,3,Net Banking,False,1.0,0
+CUST1758,"  Thomas, Rohan ",Male,73.0,chennai,05/15/2023,Basic,Month-to-month,266.27,42,11183.34,1,UPI,True,5.0,1
+CUST1353,"Patel, Sanjay",Male,42.0,THIRUVANANTHAPURAM,09/13/2022,Standard,Month-to-month,513.76,50,25688.0,0,Credit Card,False,,0
+CUST1672,"varma, lakshmi",Female,32.0,Chennai,11/19/2024,Premium,Two year,804.08,23,18493.84,1,Cash,False,3.0,0
+CUST1207,"varma, gayathri",Female,27.0,Thrissur,10/31/2025,Basic,Month-to-month,234.92,12,2819.04,4,Credit Card,False,5.0,0
+CUST1379,"VARMA, ADITYA",Male,45.0,Kollam,10/01/2026,Basic,Month-to-month,335.92,1,335.92,1,Credit Card,False,,1
+CUST1768,"  Iyer, Rohan ",Male,59.0,Bengaluru,01/04/2026,Premium,One year,782.4,10,7824.0,2,Credit Card,False,2.0,1
+CUST1412,"Joseph, Sanjay",Male,42.0,  BENGALURU ,03/05/2023,Basic,One year,286.63,44,12611.72,0,Debit Card,False,1.0,0
+CUST1794,"Patel, Suresh",Male,51.0,Bengaluru,02/05/2021,Standard,One year,521.91,69,36011.79,1,UPI,False,,0
+CUST1023,"sharma, pooja",Female,26.0,Thiruvananthapuram,06/02/2022,Standard,Month-to-month,520.26,53,27573.78,3,Cash,False,4.0,0
+CUST1340,"Patel, Priya",Female,18.0,Thrissur,10/13/2022,Standard,Month-to-month,502.7,49,24632.3,4,UPI,False,1.0,1
+CUST1695,"REDDY, VIVEK",Male,41.0,Kozhikode,10/21/2023,Standard,Month-to-month,520.2,36,18727.2,0,Net Banking,False,5.0,0
+CUST1858,"  Reddy, Revathi ",Female,20.0,Kollam,08/01/2023,Premium,Month-to-month,743.99,39,29015.61,1,Debit Card,False,5.0,0
+CUST1154,"  Reddy, Rajesh ",Male,71.0,,01/01/2021,Premium,One year,764.17,70,53491.9,1,Cash,True,4.0,0
+CUST1862,"JOSEPH, NIKHIL",Male,41.0,  Thrissur ,11/09/2024,Basic,Two year,328.51,24,7884.24,0,Cash,False,3.0,0
+CUST1557,"Joseph, Lakshmi",Female,38.0,Chennai,11/14/2020,Basic,One year,299.28,72,21548.16,4,Debit Card,False,3.0,1
+CUST1728,"  rao, hari ",Male,44.0,  Kozhikode ,05/16/2026,Standard,Month-to-month,503.0,5,2515.0,1,Cash,False,3.0,1
+CUST1663,"Kumar, Vivek",Male,53.0,Thiruvananthapuram,06/07/2023,Premium,Two year,849.01,41,34809.41,1,Debit Card,False,1.0,0
+CUST1788,"Iyer, Kavya",Female,30.0,Chennai,03/13/2023,Standard,Month-to-month,484.28,44,21308.32,1,Net Banking,False,5.0,0
+CUST1322,"Menon, Meera",Female,58.0,Kozhikode,08/29/2021,Basic,Month-to-month,318.1,62,19722.2,0,Credit Card,False,4.0,0
+CUST1580,"Rao, Anand",Male,37.0,  Thiruvananthapuram ,02/26/2024,Basic,One year,328.66,32,10517.12,1,Debit Card,False,3.0,0
+CUST1602,"Reddy, Gayathri",Female,36.0,Kozhikode,08/18/2021,Standard,Month-to-month,437.44,63,27558.72,0,Cash,False,2.0,0
+CUST1586,"Patel, Gayathri",Female,55.0,,05/01/2025,Basic,Month-to-month,271.93,18,4894.74,1,Credit Card,False,3.0,1
+CUST1569,"Varma, Kavya",Female,55.0,KOCHI,02/28/2023,Premium,One year,778.78,44,34266.32,1,Net Banking,False,1.0,0
+CUST1262,"Krishnan, Arjun",Male,52.0,Kochi,01/01/2025,Standard,Two year,461.39,22,10150.58,0,UPI,False,2.0,0
+CUST1457,"  Iyer, Aishwarya ",Female,60.0,Chennai,03/04/2021,Premium,Two year,792.63,68,53898.84,1,Net Banking,True,2.0,0
+CUST1082,"Das, Rahul",Male,28.0,,02/15/2021,Standard,Month-to-month,423.92,69,29250.48,2,Credit Card,False,4.0,0
+CUST1946,"  Kumar, Deepa ",Female,66.0,  Thiruvananthapuram ,11/30/2021,Premium,Month-to-month,912.03,59,53809.77,1,Credit Card,True,1.0,0
+CUST1464,"Pillai, Hari",Male,61.0,Thiruvananthapuram,06/11/2021,Premium,One year,761.99,65,49529.35,1,Debit Card,True,3.0,0
+CUST1551,"Pillai, Rahul",Male,39.0,Thrissur,05/12/2022,Standard,One year,505.57,54,27300.78,1,Debit Card,False,4.0,0
+CUST1333,"Joseph, Revathi",Female,63.0,Kollam,08/15/2024,Standard,One year,517.81,26,13463.06,1,Credit Card,True,4.0,0
+CUST1010,"Nair, Anjali",Female,29.0,CHENNAI,10/02/2025,Basic,Two year,329.68,13,4285.84,3,Debit Card,False,3.0,0
+CUST1470,"Pillai, Lakshmi",Female,,CHENNAI,02/13/2026,Basic,Month-to-month,321.91,8,2575.28,0,Net Banking,,3.0,0
+CUST1032,"Joseph, Suresh",Male,54.0,kollam,03/14/2021,Basic,One year,287.92,68,19578.56,1,Debit Card,False,4.0,0
+CUST1810,"rao, suresh",Male,54.0,KOZHIKODE,12/20/2023,Basic,Two year,297.31,34,10108.54,1,Debit Card,False,4.0,0
+CUST1879,"  Kumar, Kavya ",Female,33.0,Kochi,12/08/2020,Premium,Month-to-month,842.98,71,59851.58,1,Net Banking,False,2.0,0
+CUST1382,"  Varma, Sruthi ",Female,62.0,  Thrissur ,08/24/2021,Premium,Month-to-month,807.14,63,50849.82,0,Net Banking,True,2.0,1
+CUST1977,"Iyer, Sruthi",,18.0,Kochi,02/18/2022,Premium,Two year,697.55,57,39760.35,3,Cash,False,1.0,0
+CUST1801,"Joseph, Aditya",Male,38.0,,08/17/2025,Premium,Month-to-month,770.75,14,10790.5,1,Debit Card,False,2.0,1
+CUST1903,"  IYER, MEERA ",Female,73.0,Thiruvananthapuram,02/27/2022,Standard,Month-to-month,595.41,56,33342.96,1,Credit Card,True,1.0,0
+CUST1911,"Menon, Hari",Male,45.0,  Kochi ,12/10/2023,Basic,Month-to-month,355.29,35,12435.15,1,UPI,False,2.0,0
+CUST1378,"Kumar, Nikhil",Male,44.0,Kochi,03/30/2022,Basic,Month-to-month,344.31,55,18937.05,5,Net Banking,False,2.0,1
+CUST1089,"Sharma, Priya",Female,32.0,THIRUVANANTHAPURAM,04/06/2021,Basic,Month-to-month,267.06,67,17893.02,1,Net Banking,False,2.0,0
+CUST1213,"Thomas, Sanjay",Male,67.0,bengaluru,01/31/2021,Standard,One year,453.16,69,31268.04,3,Credit Card,True,2.0,0
+CUST1840,"Menon, Rahul",Male,52.0,KOCHI,07/06/2023,Premium,Month-to-month,828.28,40,33131.2,4,Net Banking,False,4.0,1
+CUST1133,"  Nair, Sneha ",Female,50.0,Kollam,11/22/2021,Basic,Two year,311.48,60,18688.8,2,Cash,False,,0
+CUST1346,"  Krishnan, Sneha ",Female,45.0,THRISSUR,02/15/2022,Basic,One year,283.56,57,16162.92,0,Debit Card,False,5.0,0
+CUST1007,"Das, Asha",Female,68.0,BENGALURU,07/05/2025,Basic,Two year,345.32,16,5525.12,0,Debit Card,True,1.0,1
+CUST1616,"Patel, Vivek",Male,56.0,Kozhikode,08/26/2025,Basic,One year,289.84,14,4057.76,1,Debit Card,False,5.0,0
+CUST1320,"Thomas, Arjun",Male,41.0,Bengaluru,12/09/2024,Basic,Month-to-month,320.79,23,7378.17,2,Net Banking,False,3.0,1
+CUST1782,"Reddy, Manoj",Male,45.0,Kozhikode,10/24/2025,Standard,Two year,489.3,12,5871.6,2,Debit Card,False,4.0,0
+CUST1187,"Gupta, Hari",Male,63.0,Chennai,09/08/2026,Basic,Month-to-month,307.3,1,307.3,2,Credit Card,True,1.0,1
+CUST1304,"Sharma, Anjali",Female,53.0,Kochi,01/28/2021,Standard,One year,477.04,70,33392.8,2,Credit Card,False,5.0,0
+CUST1031,"Pillai, Arun",Male,44.0,Kochi,06/19/2021,Basic,Month-to-month,315.8,65,20527.0,0,Net Banking,False,2.0,0
+CUST1611,"Nair, Manoj",Male,62.0,BENGALURU,06/07/2025,Standard,One year,534.36,17,9084.12,0,Cash,True,2.0,0
+CUST1240,"Pillai, Arjun",Male,51.0,Kochi,06/25/2024,Standard,Month-to-month,500.99,28,14027.72,1,Debit Card,False,1.0,0
+CUST1856,"Patel, Rohan",Male,24.0,Chennai,04/21/2021,Basic,Two year,247.49,67,16581.83,2,Credit Card,False,2.0,0
+CUST1174,"Joseph, Nisha",Female,19.0,BENGALURU,10/20/2023,Basic,Month-to-month,374.42,36,13479.12,3,Net Banking,False,2.0,1
+CUST1245,"IYER, ROHAN",Male,18.0,THRISSUR,12/06/2025,Premium,Month-to-month,869.53,10,8695.3,1,Cash,False,3.0,1
+CUST1056,"Pillai, Meera",Female,18.0,Kollam,07/08/2026,Premium,One year,792.87,3,2378.61,3,Cash,False,1.0,1
+CUST1750,"Thomas, Anjali",Female,41.0,  Thiruvananthapuram ,07/21/2025,Premium,One year,768.39,15,11525.85,1,Cash,False,5.0,0
+CUST1145,"Sharma, Asha",Female,54.0,,12/31/2022,Standard,One year,541.17,46,24893.82,1,Credit Card,False,3.0,0
+CUST1090,"Krishnan, Sanjay",Male,22.0,  Bengaluru ,03/31/2026,Standard,Month-to-month,479.01,7,3353.07,2,Debit Card,False,1.0,1
+CUST1392,"  thomas, anand ",Male,59.0,  kozhikode ,08/29/2023,Basic,Month-to-month,340.96,38,12956.48,1,Debit Card,False,2.0,1
+CUST1310,"  Sharma, Priya ",Female,70.0,Kozhikode,04/27/2024,Basic,Two year,357.21,30,10716.3,2,,True,3.0,0
+CUST1359,"Reddy, Aishwarya",Female,44.0,  Kochi ,12/16/2022,Standard,Month-to-month,508.91,47,23918.77,1,Debit Card,False,,1
+CUST1093,"Pillai, Aditya",Male,20.0,Kochi,01/22/2021,Standard,Two year,561.93,70,39335.1,2,Net Banking,False,5.0,0
+CUST1691,"Gupta, Sneha",Female,22.0,Thrissur,01/03/2022,Basic,Month-to-month,274.53,58,15922.74,0,Cash,False,1.0,0
+CUST1749,"  Nair, Sanjay ",,30.0,Bengaluru,03/07/2024,Premium,Month-to-month,815.16,32,26085.12,1,Cash,False,3.0,1
+CUST1376,"Krishnan, Sneha",Female,38.0,Kochi,05/31/2026,Basic,One year,263.91,5,1319.55,0,Net Banking,False,5.0,0
+CUST1243,"Pillai, Priya",Female,33.0,Kozhikode,10/18/2024,Premium,Month-to-month,846.09,24,20306.16,4,Credit Card,False,3.0,1
+CUST1985,"Krishnan, Priya",Female,69.0,Thiruvananthapuram,05/04/2024,Basic,One year,308.68,30,9260.4,2,Debit Card,True,5.0,0
+CUST1087,"Nair, Suresh",Male,47.0,  Kollam ,05/18/2023,Basic,Month-to-month,245.02,42,10290.84,1,Cash,False,5.0,0
+CUST1214,"IYER, GAYATHRI",Female,24.0,Bengaluru,09/25/2022,Premium,Month-to-month,846.47,49,41477.03,2,Credit Card,False,1.0,1
+CUST1981,"PATEL, ANJALI",Female,25.0,Thrissur,02/24/2022,Premium,One year,846.31,57,48239.67,1,Net Banking,False,4.0,0
+CUST1173,"Rao, Revathi",Female,18.0,THIRUVANANTHAPURAM,02/06/2021,Standard,Month-to-month,436.92,69,30147.48,0,UPI,False,1.0,0
+CUST1425,"MENON, ANAND",Male,35.0,Kozhikode,02/27/2025,Basic,One year,382.74,20,7654.8,1,Credit Card,False,2.0,0
+CUST1828,"  NAIR, MEERA ",Female,22.0,  Bengaluru ,09/03/2023,Premium,Month-to-month,743.6,38,28256.8,2,Cash,False,5.0,0
+CUST1118,"Nair, Rahul",Male,55.0,  Thiruvananthapuram ,07/10/2024,Basic,Month-to-month,279.02,28,7812.56,1,Credit Card,False,2.0,1
+CUST1119,"Iyer, Arjun",Male,31.0,CHENNAI,09/17/2023,Standard,One year,424.04,38,16113.52,2,Credit Card,False,1.0,1
+CUST1635,"iyer, meera",Female,28.0,Kochi,12/03/2024,Basic,Month-to-month,379.72,23,8733.56,1,Net Banking,False,4.0,1
+CUST1000,"Rao, Vishnu",Male,56.0,KOLLAM,03/13/2021,Standard,One year,436.36,68,29672.48,1,UPI,False,5.0,0
+CUST1394,"das, gayathri",Female,,Chennai,02/23/2025,Premium,Month-to-month,768.07,20,15361.4,2,Debit Card,,1.0,1
+CUST1401,"Reddy, Lakshmi",Female,31.0,Bengaluru,07/15/2022,Basic,Month-to-month,220.38,52,11459.76,1,UPI,False,5.0,0
+CUST1404,"Menon, Hari",Male,45.0,thiruvananthapuram,11/08/2021,Standard,Two year,424.46,60,25467.6,2,Net Banking,False,3.0,0
+CUST1242,"Reddy, Rajesh",Male,37.0,Bengaluru,08/25/2022,Standard,Two year,556.12,50,27806.0,3,UPI,False,2.0,0
+CUST1849,"menon, anjali",Female,37.0,Bengaluru,07/18/2026,Standard,Two year,520.14,3,1560.42,1,Credit Card,False,3.0,0
+CUST1162,"  Rao, Vivek ",Male,72.0,Bengaluru,03/17/2024,Standard,Month-to-month,444.98,31,13794.38,1,Cash,True,4.0,0
+CUST1114,"PILLAI, MEERA",Female,57.0,Kozhikode,09/13/2026,Premium,Month-to-month,864.0,1,864.0,1,Cash,False,2.0,1
+CUST1150,"Joseph, Kavya",Female,31.0,Thiruvananthapuram,04/01/2022,Standard,Month-to-month,398.14,55,21897.7,1,UPI,False,5.0,0
+CUST1587,"Sharma, Vishnu",Male,51.0,Kozhikode,07/17/2022,Premium,Month-to-month,792.03,52,41185.56,0,UPI,False,3.0,0
+CUST1909,"MENON, ARUN",Male,58.0,Kochi,05/16/2026,Basic,Month-to-month,367.75,5,1838.75,2,Debit Card,False,2.0,1
+CUST1725,"rao, sanjay",Male,22.0,Bengaluru,12/13/2021,Basic,Two year,185.82,59,10963.38,1,Cash,False,3.0,0
+CUST1368,"DAS, RAHUL",Male,,  thrissur ,02/04/2026,Premium,Month-to-month,774.02,8,6192.16,1,UPI,,3.0,1
+CUST1543,"Thomas, Nikhil",Male,51.0,Chennai,10/09/2021,Premium,Two year,780.16,61,47589.76,1,Cash,False,5.0,0
+CUST1477,"Patel, Manoj",Male,,Kochi,05/11/2021,Basic,Month-to-month,296.64,66,19578.24,0,UPI,,1.0,0
+CUST1532,"Varma, Rohan",Male,19.0,Thrissur,09/03/2025,Basic,Month-to-month,242.38,14,3393.32,2,Net Banking,False,2.0,1
+CUST1987,"Nair, Rohan",Male,47.0,  KOCHI ,04/19/2021,Premium,Two year,823.9,67,55201.3,1,Net Banking,False,2.0,0
+CUST1807,"Menon, Arun",Male,36.0,Thiruvananthapuram,02/18/2023,Basic,One year,281.28,45,12657.6,2,UPI,False,5.0,0
+CUST1958,"Krishnan, Sruthi",Female,18.0,Kochi,08/09/2025,Basic,Month-to-month,298.87,14,4184.18,0,Credit Card,False,4.0,0
+CUST1258,"  Das, Arjun ",Male,39.0,Chennai,08/03/2026,Standard,One year,515.77,2,1031.54,0,Debit Card,False,2.0,1
+CUST1845,"  thomas, nikhil ",Male,41.0,  Chennai ,01/21/2023,Basic,One year,298.87,45,13449.15,1,Debit Card,False,5.0,0
+CUST1135,"Kumar, Rahul",Male,46.0,Kochi,10/25/2025,Standard,Month-to-month,526.61,12,6319.32,1,UPI,False,4.0,0
+CUST1924,"Iyer, Suresh",Male,62.0,Kozhikode,10/16/2021,Premium,Month-to-month,824.92,61,50320.12,3,Net Banking,True,,1
+CUST1871,"Das, Hari",Male,58.0,KOCHI,08/23/2023,Basic,Two year,304.27,38,11562.26,1,Credit Card,False,1.0,0
+CUST1796,"Das, Anjali",Female,67.0,Kollam,09/27/2024,Basic,Month-to-month,341.87,25,8546.75,1,Cash,True,3.0,0
+CUST1501,"Kumar, Kavya",Female,18.0,THIRUVANANTHAPURAM,09/12/2021,Standard,One year,506.99,62,31433.38,1,UPI,False,2.0,0
+CUST1538,"Reddy, Kavya",Female,33.0,Thiruvananthapuram,08/10/2025,Basic,Month-to-month,224.51,14,3143.14,1,Net Banking,False,4.0,1
+CUST1653,"Iyer, Divya",Female,18.0,Kollam,05/31/2023,Basic,Month-to-month,247.86,41,10162.26,2,Credit Card,False,1.0,1
+CUST1581,"Reddy, Deepa",Female,39.0,  Thiruvananthapuram ,10/22/2023,Premium,Month-to-month,791.42,36,28491.12,0,Debit Card,False,3.0,1
+CUST1343,"Reddy, Kavya",Female,36.0,KOZHIKODE,01/03/2025,Basic,Month-to-month,324.48,22,7138.56,2,Cash,False,4.0,0
+CUST1674,"Sharma, Aishwarya",Female,31.0,BENGALURU,01/01/2026,Standard,Month-to-month,441.65,10,4416.5,1,,False,5.0,0
+CUST1621,"reddy, rahul",Male,27.0,Bengaluru,10/06/2021,Standard,One year,515.54,61,31447.94,2,Net Banking,False,1.0,0
+CUST1293,"Rao, Rahul",Male,22.0,Kochi,11/04/2021,Basic,Month-to-month,373.97,60,22438.2,1,UPI,False,5.0,0
+CUST1364,"REDDY, RAHUL",Male,46.0,chennai,10/07/2023,Basic,One year,317.83,37,11759.71,0,Net Banking,False,5.0,0
+CUST1627,"Iyer, Arun",Male,24.0,KOLLAM,08/22/2025,Premium,Two year,790.63,14,11068.82,3,UPI,False,5.0,0
+CUST1014,"VARMA, SNEHA",Female,32.0,,10/15/2021,Basic,Month-to-month,344.33,61,21004.13,1,Credit Card,False,5.0,0
+CUST1086,"  Kumar, Vivek ",Male,58.0,THIRUVANANTHAPURAM,01/19/2025,Standard,Two year,509.47,21,10698.87,2,Debit Card,False,5.0,0
+CUST1370,"  Reddy, Vishnu ",Male,36.0,THIRUVANANTHAPURAM,07/04/2026,Basic,Month-to-month,269.64,3,808.92,1,Net Banking,False,2.0,1
+CUST1165,"Reddy, Revathi",Female,60.0,Kollam,12/07/2021,Basic,One year,232.15,59,13696.85,3,Net Banking,True,2.0,0
+CUST1880,"PILLAI, MANOJ",Male,32.0,  Kozhikode ,08/10/2022,Basic,One year,253.84,51,12945.84,2,Credit Card,False,5.0,0
+CUST1335,"Joseph, Nisha",Female,,Kollam,04/21/2025,Premium,One year,815.37,18,14676.66,2,Debit Card,,3.0,1
+CUST1059,"  Thomas, Aishwarya ",Female,22.0,Kozhikode,09/08/2026,Basic,Two year,357.82,1,357.82,4,UPI,False,2.0,0
+CUST1354,"  sharma, lakshmi ",Female,74.0,  KOZHIKODE ,11/24/2020,Standard,Month-to-month,542.33,72,39047.76,1,Credit Card,True,5.0,0
+CUST1424,"  DAS, VIVEK ",Male,68.0,Kochi,07/09/2022,Standard,Month-to-month,442.52,52,23011.04,3,Net Banking,True,5.0,0
+CUST1292,"Krishnan, Meera",Female,18.0,Kochi,12/24/2023,Premium,Month-to-month,787.68,34,26781.12,0,UPI,False,2.0,1
+CUST1041,"Patel, Nisha",Female,73.0,Kozhikode,10/22/2023,Basic,Month-to-month,294.3,36,10594.8,3,Debit Card,True,2.0,0
+CUST1329,"  Rao, Lakshmi ",,32.0,Thrissur,03/26/2026,Basic,Month-to-month,266.14,7,1862.98,1,Net Banking,False,2.0,0
+CUST1429,"Das, Gayathri",Female,53.0,,05/05/2025,Premium,One year,778.85,18,14019.3,0,UPI,False,2.0,1
+CUST1079,"  Kumar, Sneha ",Female,60.0,Kochi,07/26/2021,Premium,Two year,778.48,64,49822.72,2,Cash,True,3.0,0
+CUST1028,"Reddy, Gayathri",Female,29.0,Bengaluru,08/15/2023,Standard,Two year,492.11,39,19192.29,5,Net Banking,False,3.0,1
+CUST1254,"rao, revathi",Female,47.0,Kollam,05/12/2024,Standard,One year,502.9,30,15087.0,0,UPI,False,2.0,0
+CUST1748,"Rao, Sanjay",Male,26.0,Kochi,04/17/2023,Basic,One year,393.09,43,16902.87,0,Net Banking,False,3.0,0
+CUST1458,"iyer, aishwarya",Female,22.0,KOCHI,07/10/2026,Basic,One year,350.89,3,1052.67,0,Net Banking,False,5.0,0
+CUST1383,"Das, Rohan",Male,21.0,Kollam,09/28/2026,Basic,Month-to-month,278.7,1,278.7,0,UPI,False,4.0,0
+CUST1313,"Varma, Aditya",Male,52.0,Kochi,06/10/2022,Standard,Month-to-month,505.36,53,26784.08,1,Debit Card,False,5.0,0
+CUST1084,"PATEL, DEEPA",Female,26.0,Chennai,02/10/2024,Standard,Month-to-month,494.15,33,16306.95,1,Cash,False,3.0,0
+CUST1574,"Rao, Rajesh",Male,54.0,Kochi,07/01/2025,Basic,Two year,216.25,16,3460.0,2,Cash,False,3.0,0
+CUST1136,"Gupta, Revathi",Female,53.0,BENGALURU,09/07/2025,Basic,One year,298.94,13,3886.22,4,UPI,False,3.0,0
+CUST1111,"Patel, Pooja",Female,39.0,Thiruvananthapuram,06/04/2023,Standard,Month-to-month,437.93,41,17955.13,2,UPI,False,3.0,1
+CUST1194,"Gupta, Deepa",Female,69.0,Bengaluru,01/26/2025,Standard,Two year,513.66,21,10786.86,2,Debit Card,True,4.0,0
+CUST1178,"kumar, divya",Female,36.0,Thiruvananthapuram,09/18/2024,Premium,Month-to-month,813.38,25,20334.5,3,Debit Card,False,2.0,1
+CUST1884,"  Das, Sruthi ",Female,46.0,  BENGALURU ,07/04/2023,Basic,Month-to-month,349.65,40,13986.0,0,UPI,False,5.0,0
+CUST1496,"IYER, NIKHIL",Male,61.0,kochi,03/31/2023,Basic,Month-to-month,297.25,43,12781.75,1,Debit Card,True,1.0,0
+CUST1129,"Varma, Asha",Female,42.0,KOCHI,12/04/2021,Basic,Month-to-month,255.21,59,15057.39,0,,False,3.0,0
+CUST1337,"Thomas, Hari",Male,28.0,  kochi ,06/17/2025,Standard,Month-to-month,497.69,16,7963.04,1,Credit Card,False,4.0,1
+CUST1608,"Reddy, Sruthi",Female,19.0,Chennai,09/05/2023,Basic,Month-to-month,270.05,38,10261.9,0,Net Banking,False,3.0,1
+CUST1124,"Iyer, Sruthi",Female,24.0,  Thrissur ,05/20/2026,Basic,Two year,341.47,5,1707.35,2,Debit Card,False,3.0,1
+CUST1959,"RAO, SURESH",Male,58.0,Bengaluru,07/26/2024,Premium,One year,816.8,27,22053.6,2,Credit Card,False,4.0,0
+CUST1226,"Nair, Lakshmi",Female,27.0,chennai,10/12/2024,Basic,One year,282.81,24,6787.44,6,Debit Card,False,1.0,1
+CUST1268,"  Pillai, Anjali ",Female,30.0,Thrissur,03/21/2026,Premium,One year,794.22,7,5559.54,1,Debit Card,False,4.0,1
+CUST1976,"  PATEL, MANOJ ",Male,22.0,Kozhikode,07/30/2023,Premium,Month-to-month,787.25,39,30702.75,2,UPI,False,4.0,1
+CUST1999,"Reddy, Pooja",Female,60.0,,05/13/2021,Premium,One year,822.04,66,54254.64,2,Cash,True,1.0,1
+CUST1103,"DAS, ARUN",Male,31.0,KOCHI,12/09/2024,Basic,One year,327.45,23,7531.35,1,UPI,False,5.0,0
+CUST1593,"iyer, lakshmi",Female,62.0,KOCHI,10/06/2023,Premium,Month-to-month,803.35,37,29723.95,3,Credit Card,True,2.0,1
+CUST1957,"Reddy, Kavya",Female,62.0,Kozhikode,02/27/2022,Basic,One year,266.87,56,14944.72,3,Cash,True,3.0,0
+CUST1655,"IYER, ANJALI",Female,67.0,  Kochi ,08/30/2024,Standard,Month-to-month,520.22,26,13525.72,1,UPI,True,5.0,1
+CUST1227,"Varma, Priya",Female,24.0,kochi,05/24/2023,Basic,Month-to-month,301.86,41,12376.26,1,UPI,False,3.0,1
+CUST1882,"Sharma, Aditya",Male,71.0,Kochi,12/19/2025,Basic,One year,298.83,10,2988.3,2,Credit Card,True,1.0,1
+CUST1301,"Rao, Meera",Female,55.0,KOCHI,12/03/2024,Standard,Month-to-month,506.35,23,11646.05,5,Net Banking,False,3.0,1
+CUST1275,"  Iyer, Rajesh ",Male,,kollam,11/15/2024,Standard,Month-to-month,535.72,23,12321.56,3,Credit Card,,2.0,1
+CUST1126,"Menon, Vishnu",Male,48.0,Bengaluru,12/27/2025,Basic,Month-to-month,321.81,10,3218.1,3,Cash,False,3.0,1
+CUST1405,"  Sharma, Pooja ",Female,73.0,Thrissur,08/08/2022,Basic,Two year,287.11,51,14642.61,2,Credit Card,True,4.0,1
+CUST1888,"Das, Sanjay",Male,72.0,thrissur,10/05/2023,Standard,One year,444.26,37,16437.62,1,Credit Card,True,5.0,0
+CUST1036,"Joseph, Aishwarya",Female,61.0,kochi,11/11/2024,Basic,Month-to-month,307.17,23,7064.91,3,Credit Card,True,2.0,1
+CUST1139,"Nair, Rajesh",Male,69.0,Kozhikode,10/13/2022,Basic,Month-to-month,271.39,49,13298.11,1,Net Banking,True,4.0,0
+CUST1303,"Pillai, Nisha",Female,74.0,kochi,07/24/2021,Standard,Month-to-month,427.53,64,27361.92,1,Credit Card,True,5.0,0
+CUST1267,"RAO, ARJUN",Male,51.0,Thiruvananthapuram,08/20/2024,Standard,Month-to-month,469.58,26,12209.08,0,UPI,False,,0
+CUST1533,"  THOMAS, SANJAY ",Male,65.0,Kozhikode,06/18/2021,Basic,Two year,278.43,65,18097.95,5,Debit Card,True,5.0,0
+CUST1545,"Gupta, Kiran",Male,44.0,Thiruvananthapuram,08/27/2024,Basic,Month-to-month,221.56,26,5760.56,1,Credit Card,False,5.0,0
+CUST1212,"  sharma, asha ",Female,52.0,Chennai,01/14/2026,Standard,One year,503.03,9,4527.27,2,Debit Card,False,3.0,0
+CUST1468,"Kumar, Aditya",Male,44.0,Kollam,10/04/2025,Standard,Month-to-month,434.53,13,5648.89,1,Cash,False,3.0,0
+CUST1198,"Krishnan, Nikhil",Male,22.0,kochi,08/03/2026,Standard,Month-to-month,459.13,2,918.26,1,Cash,False,5.0,0
+CUST1527,"Thomas, Suresh",Male,56.0,Thrissur,07/19/2025,Standard,One year,476.15,15,7142.25,0,UPI,False,4.0,0
+CUST1792,"Kumar, Nisha",Female,65.0,KOCHI,10/08/2022,Basic,Month-to-month,329.11,49,16126.39,0,Debit Card,True,4.0,0
+CUST1241,"Iyer, Anjali",Female,64.0,Kochi,11/10/2021,Basic,Two year,395.29,60,23717.4,3,Debit Card,True,2.0,1
+CUST1342,"Kumar, Aishwarya",Female,,THRISSUR,02/02/2023,Premium,One year,780.68,45,35130.6,0,Credit Card,,5.0,0
+CUST1549,"Joseph, Lakshmi",Female,47.0,Thrissur,11/10/2022,Basic,One year,311.19,48,14937.12,2,Cash,False,4.0,0
+CUST1386,"Kumar, Suresh",Male,68.0,Chennai,09/07/2025,Standard,Two year,496.53,13,6454.89,2,Net Banking,True,3.0,0
+CUST1857,"DAS, MANOJ",Male,35.0,thiruvananthapuram,02/21/2025,Basic,Two year,337.18,20,6743.6,1,Cash,False,4.0,0
+CUST1206,"Sharma, Gayathri",Female,39.0,Thiruvananthapuram,07/10/2024,Standard,Month-to-month,433.33,28,12133.24,1,UPI,False,3.0,1
+CUST1295,"Joseph, Sneha",Female,19.0,Thrissur,06/27/2021,Premium,Month-to-month,812.77,65,52830.05,2,Debit Card,False,4.0,0
+CUST1769,"das, rohan",Male,71.0,bengaluru,07/21/2025,Standard,Month-to-month,394.13,15,5911.95,3,Debit Card,True,4.0,1
+CUST1073,"Das, Vishnu",Male,25.0,Kollam,06/16/2024,Standard,Month-to-month,453.17,28,12688.76,1,Net Banking,False,2.0,1
+CUST1744,"das, sneha",Female,36.0,Thrissur,03/26/2024,Standard,One year,492.0,31,15252.0,1,Net Banking,False,4.0,0
+CUST1104,"Iyer, Sruthi",,,chennai,07/04/2024,Basic,One year,322.33,28,9025.24,0,UPI,,3.0,0
+CUST1837,"  Gupta, Aditya ",Male,33.0,Kochi,03/17/2024,Standard,One year,506.6,31,15704.6,1,Debit Card,False,2.0,0
+CUST1708,"krishnan, anand",Male,36.0,Kollam,06/29/2021,Basic,Month-to-month,341.85,65,22220.25,2,UPI,False,,0
+CUST1963,"KRISHNAN, KIRAN",Male,73.0,CHENNAI,09/12/2025,Standard,One year,524.79,13,6822.27,3,Credit Card,True,5.0,0
+CUST1016,"Thomas, Meera",Female,56.0,Kozhikode,06/30/2025,Basic,One year,269.02,16,4304.32,3,Net Banking,False,2.0,1
+CUST1439,"THOMAS, RAHUL",Male,43.0,kochi,12/25/2024,Premium,Month-to-month,782.19,22,17208.18,0,Debit Card,False,3.0,1
+CUST1091,"Thomas, Kavya",Female,66.0,Thiruvananthapuram,05/15/2024,Standard,Month-to-month,496.14,29,14388.06,1,Net Banking,True,5.0,0
+CUST1088,"Iyer, Divya",Female,56.0,  BENGALURU ,12/02/2022,Basic,Month-to-month,280.34,47,13175.98,2,UPI,False,2.0,1
+CUST1450,"Varma, Aishwarya",Female,19.0,Kollam,12/05/2020,Basic,Two year,269.24,71,19116.04,0,Cash,False,4.0,0
+CUST1102,"Krishnan, Deepa",Female,38.0,KOZHIKODE,03/14/2024,Standard,One year,449.49,32,14383.68,3,UPI,False,3.0,1
+CUST1238,"Das, Suresh",Male,18.0,Bengaluru,06/20/2021,Standard,One year,514.82,65,33463.3,2,Net Banking,False,5.0,0
+CUST1720,"Kumar, Arjun",Male,36.0,Kochi,11/11/2023,Basic,Two year,311.46,36,11212.56,1,Cash,False,5.0,0
+CUST1246,"  Nair, Meera ",Female,18.0,Thiruvananthapuram,09/24/2022,Premium,Month-to-month,741.52,49,36334.48,2,Cash,False,2.0,1
+CUST1712,"KUMAR, NISHA",Female,63.0,Kollam,07/15/2024,Basic,One year,250.15,27,6754.05,2,Credit Card,True,3.0,0
+CUST1157,"Gupta, Meera",Female,,  Kollam ,05/31/2025,Premium,Month-to-month,784.28,17,13332.76,2,Cash,,3.0,1
+CUST1479,"Krishnan, Vivek",Male,36.0,  thrissur ,10/11/2021,Premium,Two year,797.45,61,48644.45,2,UPI,False,1.0,0
+CUST1645,"  Kumar, Kiran ",Male,45.0,Thiruvananthapuram,02/04/2021,Basic,Month-to-month,267.68,69,18469.92,4,Cash,False,2.0,0
+CUST1843,"Sharma, Aditya",Male,63.0,Kochi,11/19/2020,Standard,One year,499.11,72,35935.92,3,Cash,True,3.0,0
+CUST1821,"  Sharma, Kavya ",Female,,KOZHIKODE,01/20/2023,Standard,Month-to-month,525.55,46,24175.3,1,Credit Card,,1.0,1
+CUST1018,"Gupta, Priya",Female,68.0,Kozhikode,08/06/2023,Basic,Month-to-month,313.04,39,12208.56,2,Cash,True,1.0,1
+CUST1954,"  Menon, Sneha ",Female,67.0,Kozhikode,01/02/2022,Premium,Month-to-month,723.75,58,41977.5,1,Debit Card,True,,0
+CUST1121,"PATEL, AISHWARYA",Female,43.0,Thiruvananthapuram,06/06/2025,Basic,One year,237.11,17,4030.87,1,Cash,False,2.0,0
+CUST1834,"MENON, SRUTHI",Female,20.0,Bengaluru,08/02/2023,Standard,Month-to-month,495.11,39,19309.29,3,Cash,False,4.0,1
+CUST1979,"DAS, AISHWARYA",Female,21.0,Chennai,06/28/2023,Basic,One year,223.67,40,8946.8,1,UPI,False,4.0,0
+CUST1274,"DAS, ARJUN",Male,70.0,bengaluru,04/05/2024,Standard,Month-to-month,472.4,31,14644.4,1,UPI,True,1.0,1
+CUST1433,"Menon, Vishnu",Male,60.0,Kochi,09/29/2025,Basic,One year,262.19,13,3408.47,1,Debit Card,True,4.0,0
+CUST1916,"IYER, NISHA",Female,26.0,Kozhikode,06/01/2021,Premium,Month-to-month,813.24,65,52860.6,2,UPI,False,2.0,1
+CUST1311,"Gupta, Priya",Female,39.0,Kochi,03/07/2026,Basic,Month-to-month,317.32,7,2221.24,2,Debit Card,False,4.0,1
+CUST1757,"Menon, Rajesh",Male,56.0,  KOLLAM ,01/16/2022,Basic,Month-to-month,233.12,58,13520.96,1,Cash,False,3.0,0
+CUST1833,"SHARMA, HARI",Male,37.0,Kollam,05/14/2021,Standard,One year,517.87,66,34179.42,0,Credit Card,False,4.0,0
+CUST1546,"  Rao, Vivek ",Male,69.0,  Kochi ,12/04/2021,Standard,One year,502.0,59,29618.0,2,,True,2.0,1
+CUST1181,"Kumar, Anand",Male,32.0,Kochi,12/21/2024,Basic,One year,245.77,22,5406.94,3,Net Banking,False,3.0,0
+CUST1184,"Patel, Nikhil",Male,41.0,Kochi,02/18/2024,Basic,Month-to-month,254.28,32,8136.96,1,Credit Card,False,5.0,0
+CUST1406,"Thomas, Rohan",Male,21.0,Bengaluru,05/02/2022,Premium,Month-to-month,743.32,54,40139.28,1,Cash,False,1.0,0
+CUST1606,"  krishnan, rahul ",Male,66.0,Thrissur,08/22/2024,Standard,Month-to-month,601.74,26,15645.24,2,UPI,True,2.0,1
+CUST1692,"Pillai, Deepa",,52.0,  Kozhikode ,07/15/2024,Basic,Month-to-month,297.29,27,8026.83,1,Credit Card,False,2.0,1
+CUST1520,"Iyer, Sanjay",Male,73.0,Kochi,06/02/2025,Basic,One year,301.99,17,5133.83,0,,True,2.0,0
+CUST1380,"Kumar, Manoj",,51.0,Thrissur,10/30/2023,Basic,Month-to-month,256.68,36,9240.48,3,Credit Card,False,1.0,0
+CUST1410,"  IYER, VISHNU ",Male,68.0,KOZHIKODE,10/16/2021,Standard,One year,509.27,61,31065.47,4,Cash,True,5.0,0
+CUST1634,"Menon, Hari",Male,51.0,Kozhikode,07/07/2026,Basic,Month-to-month,252.27,3,756.81,1,Debit Card,False,5.0,1
+CUST1369,"Nair, Lakshmi",Female,30.0,Kollam,06/14/2023,Premium,Month-to-month,850.26,41,34860.66,1,Credit Card,False,1.0,1
+CUST1814,"Krishnan, Priya",Female,65.0,  Kochi ,03/16/2024,Standard,Two year,537.23,31,16654.13,2,Debit Card,True,,0
+CUST1831,"PILLAI, ROHAN",Male,68.0,Chennai,06/07/2025,Standard,One year,507.46,17,8626.82,2,Cash,True,5.0,0
+CUST1752,"NAIR, RAHUL",Male,71.0,KOCHI,03/17/2024,Premium,One year,799.03,31,24769.93,3,,True,1.0,1
+CUST1078,"menon, asha",Female,70.0,  Thrissur ,01/23/2022,Basic,Two year,278.16,58,16133.28,1,Credit Card,True,1.0,0
+CUST1573,"Pillai, Hari",Male,43.0,  Kochi ,01/27/2026,Basic,Month-to-month,272.5,9,2452.5,1,Cash,False,1.0,1
+CUST1637,"Pillai, Manoj",Male,25.0,  bengaluru ,06/30/2022,Premium,Month-to-month,798.65,52,41529.8,0,UPI,False,,0
+CUST1607,"Menon, Sneha",Female,39.0,THRISSUR,06/21/2025,Basic,One year,260.51,16,4168.16,0,Net Banking,False,5.0,0
+CUST1793,"kumar, meera",Female,70.0,Kozhikode,03/25/2026,Basic,One year,238.81,7,1671.67,0,Credit Card,True,1.0,0
+CUST1992,"Thomas, Nikhil",Male,67.0,Chennai,09/18/2024,Basic,Month-to-month,309.89,25,7747.25,0,Debit Card,True,1.0,0
+CUST1829,"Thomas, Vivek",,60.0,CHENNAI,11/13/2020,Basic,Two year,311.32,72,22415.04,3,Credit Card,True,,0
+CUST1922,"Reddy, Manoj",Male,37.0,Kozhikode,05/26/2024,Premium,Month-to-month,749.59,29,21738.11,1,Debit Card,False,5.0,1
+CUST1416,"  Varma, Anjali ",Female,51.0,kozhikode,02/17/2026,Basic,Two year,261.3,8,2090.4,0,Net Banking,False,5.0,0
+CUST1918,"Patel, Sanjay",Male,31.0,Kochi,09/27/2025,Premium,Two year,770.94,13,10022.22,0,Credit Card,False,5.0,0
+CUST1561,"varma, nikhil",Male,39.0,Thrissur,04/21/2023,Basic,Month-to-month,315.61,42,13255.62,1,UPI,False,1.0,0
+CUST1067,"Krishnan, Arjun",Male,20.0,  Kollam ,10/10/2021,Premium,Month-to-month,836.7,61,51038.7,3,UPI,False,3.0,1
+CUST1536,"Reddy, Suresh",Male,45.0,Thiruvananthapuram,07/29/2023,Standard,Month-to-month,527.26,39,20563.14,0,Cash,False,2.0,1
+CUST1077,"Iyer, Aditya",Male,46.0,Thiruvananthapuram,01/03/2021,Premium,Month-to-month,834.75,70,58432.5,2,Cash,False,2.0,0
+CUST1105,"Krishnan, Gayathri",Female,65.0,Kochi,12/27/2021,Basic,Month-to-month,349.77,58,20286.66,2,Credit Card,True,5.0,0
+CUST1262,"Krishnan, Arjun",Male,52.0,Kochi,01/01/2025,Standard,Two year,461.39,22,10150.58,0,UPI,False,2.0,0
+CUST1779,"nair, nisha",,53.0,Thrissur,09/20/2023,Standard,Month-to-month,489.11,37,18097.07,3,Net Banking,False,4.0,0
+CUST1638,"Sharma, Priya",Female,19.0,Thrissur,02/07/2024,Standard,Month-to-month,452.6,33,14935.8,2,UPI,False,1.0,1
+CUST1559,"Varma, Revathi",Female,59.0,  Bengaluru ,04/28/2025,Premium,Two year,774.55,18,13941.9,5,Credit Card,False,3.0,1
+CUST1964,"Pillai, Pooja",Female,50.0,  Kochi ,02/15/2022,Basic,Month-to-month,249.82,57,14239.74,0,Cash,False,4.0,0
+CUST1690,"  pillai, kavya ",Female,62.0,Kochi,06/18/2021,Basic,Month-to-month,288.41,65,18746.65,1,Net Banking,True,4.0,0
+CUST1866,"  Gupta, Lakshmi ",Female,33.0,Kollam,02/17/2026,Basic,Month-to-month,280.43,8,2243.44,0,Debit Card,False,3.0,1
+CUST1937,"Kumar, Rohan",Male,52.0,Kochi,12/27/2022,Basic,Month-to-month,348.22,46,16018.12,2,Credit Card,False,5.0,0
+CUST1868,"Varma, Vivek",Male,57.0,Kochi,06/06/2023,Standard,Month-to-month,485.51,41,19905.91,0,UPI,False,5.0,0
+CUST1735,"Gupta, Anjali",Female,20.0,  Kochi ,12/01/2025,Basic,Month-to-month,336.96,11,3706.56,1,Net Banking,False,5.0,1
+CUST1777,"Patel, Rahul",Male,52.0,  BENGALURU ,03/06/2025,Premium,One year,750.56,20,15011.2,0,Cash,False,1.0,0
+CUST1490,"Krishnan, Pooja",Female,38.0,  CHENNAI ,02/27/2026,Premium,Month-to-month,748.23,8,5985.84,2,UPI,False,4.0,1
+CUST1997,"JOSEPH, NIKHIL",Male,67.0,  Kollam ,02/16/2021,Standard,Month-to-month,506.89,69,34975.41,1,Net Banking,True,5.0,0
+CUST1842,"  DAS, AISHWARYA ",Female,27.0,kozhikode,09/18/2026,Basic,Month-to-month,305.76,1,305.76,1,UPI,False,4.0,0
+CUST1605,"Thomas, Gayathri",Female,46.0,Kochi,05/04/2023,Premium,Month-to-month,804.25,42,33778.5,2,Cash,False,2.0,1
+CUST1363,"  Patel, Nisha ",Female,68.0,  THIRUVANANTHAPURAM ,04/14/2024,Premium,Month-to-month,815.91,31,25293.21,4,UPI,True,3.0,1
+CUST1069,"joseph, aditya",Male,43.0,thiruvananthapuram,09/23/2025,Standard,Two year,451.73,13,5872.49,0,Net Banking,False,4.0,0
+CUST1548,"PATEL, ASHA",Female,21.0,Thiruvananthapuram,03/23/2024,Basic,One year,282.61,31,8760.91,1,Cash,False,5.0,0
+CUST1160,"Menon, Meera",Female,38.0,Kochi,04/15/2022,Standard,Month-to-month,550.93,55,30301.15,2,,False,2.0,1
+CUST1011,"Gupta, Asha",Female,20.0,Thrissur,04/26/2021,Premium,One year,831.64,67,55719.88,1,Debit Card,False,,0
+CUST1144,"  Menon, Pooja ",Female,69.0,KOCHI,08/13/2023,Premium,One year,863.55,39,33678.45,1,Cash,True,1.0,1
+CUST1517,"Patel, Rajesh",Male,41.0,Kollam,12/19/2020,Standard,Month-to-month,492.85,71,34992.35,3,Cash,False,5.0,0
+CUST1427,"Menon, Asha",Female,53.0,Bengaluru,02/05/2022,Basic,Month-to-month,350.55,57,19981.35,1,Cash,False,2.0,0
+CUST1639,"  Kumar, Revathi ",Female,73.0,  Bengaluru ,02/25/2022,Basic,Month-to-month,247.07,56,13835.92,3,UPI,True,3.0,0
+CUST1176,"Das, Deepa",,66.0,  Thiruvananthapuram ,02/02/2025,Basic,One year,285.58,21,5997.18,3,Credit Card,True,2.0,0
+CUST1440,"Kumar, Lakshmi",Female,65.0,kochi,09/11/2024,Premium,One year,816.3,26,21223.8,2,Cash,True,3.0,1
+CUST1521,"Joseph, Vishnu",Male,20.0,Kochi,10/12/2021,Basic,Month-to-month,266.89,61,16280.29,0,UPI,False,4.0,0
+CUST1869,"Das, Suresh",Male,54.0,Kollam,02/12/2022,Standard,One year,548.59,57,31269.63,2,Debit Card,False,4.0,0
+CUST1941,"Varma, Arjun",Male,,Thiruvananthapuram,02/06/2024,Basic,Month-to-month,302.48,33,9981.84,0,Net Banking,,1.0,0
+CUST1688,"Rao, Vivek",Male,32.0,Kochi,03/15/2022,Basic,Month-to-month,4999.0,56,279944.0,2,Cash,False,5.0,0
+CUST1231,"Nair, Priya",Female,25.0,Chennai,06/22/2022,Basic,Month-to-month,306.41,53,16239.73,0,Debit Card,False,,0
+CUST1210,"Patel, Hari",Male,,Bengaluru,01/22/2025,Standard,Month-to-month,503.13,21,10565.73,1,Debit Card,,2.0,1
+CUST1640,"  JOSEPH, SNEHA ",Female,38.0,Thiruvananthapuram,12/15/2023,Basic,Month-to-month,264.02,35,9240.7,4,Cash,False,5.0,0
+CUST1143,"Gupta, Anand",Male,48.0,Kochi,11/07/2025,Basic,Month-to-month,285.85,11,3144.35,0,,False,3.0,0
+CUST1753,"  Reddy, Pooja ",Female,19.0,Kozhikode,06/05/2024,Premium,Two year,773.68,29,22436.72,0,Net Banking,False,4.0,0
+CUST1519,"PATEL, KAVYA",Female,31.0,  Thrissur ,10/09/2022,Basic,Month-to-month,246.8,49,12093.2,1,Credit Card,False,3.0,0
+CUST1368,"DAS, RAHUL",Male,,  thrissur ,02/04/2026,Premium,Month-to-month,774.02,8,6192.16,1,UPI,,3.0,1
+CUST1298,"KRISHNAN, ARUN",Male,27.0,Kollam,05/28/2024,Premium,Month-to-month,730.83,29,21194.07,2,UPI,False,3.0,1
+CUST1766,"Gupta, Divya",Female,23.0,  KOLLAM ,08/17/2026,Standard,One year,471.71,2,943.42,1,Credit Card,False,5.0,0
+CUST1428,"Kumar, Aditya",Male,20.0,Kochi,09/14/2022,Standard,Two year,504.99,50,25249.5,2,Credit Card,False,2.0,0
+CUST1612,"reddy, pooja",Female,61.0,Bengaluru,05/31/2024,Standard,One year,477.62,29,13850.98,3,Cash,True,2.0,1
+CUST1951,"Rao, Nikhil",Male,19.0,CHENNAI,10/04/2024,Standard,Month-to-month,544.06,25,13601.5,1,Debit Card,False,3.0,0
+CUST1936,"Rao, Anand",Male,47.0,Bengaluru,05/02/2025,Basic,Month-to-month,292.66,18,5267.88,0,Cash,False,5.0,0
+CUST1008,"KUMAR, ROHAN",Male,70.0,Thrissur,09/26/2026,Basic,Two year,317.27,1,317.27,1,Cash,True,5.0,0
+CUST1156,"Joseph, Rajesh",Male,41.0,Kochi,05/30/2024,Premium,Two year,709.88,29,20586.52,0,,False,2.0,0
+CUST1539,"SHARMA, RAHUL",Male,40.0,Bengaluru,12/12/2024,Basic,Month-to-month,305.27,22,6715.94,1,Credit Card,False,5.0,1
+CUST1506,"  PILLAI, DEEPA ",Female,52.0,Kollam,02/29/2024,Premium,One year,798.87,32,25563.84,3,Cash,False,1.0,1
+CUST1436,"Krishnan, Sruthi",Female,47.0,THIRUVANANTHAPURAM,07/20/2022,Basic,Month-to-month,250.4,52,13020.8,1,Net Banking,False,5.0,0
+CUST1266,"Gupta, Vivek",Male,54.0,KOZHIKODE,03/02/2024,Basic,Two year,378.4,32,12108.8,2,UPI,False,2.0,1
+CUST1461,"  Rao, Manoj ",Male,63.0,  Kochi ,12/19/2020,Standard,One year,476.39,71,33823.69,5,Debit Card,True,2.0,0
+CUST1576,"Rao, Nisha",Female,58.0,Thrissur,08/29/2025,Premium,Month-to-month,829.37,14,11611.18,1,Cash,False,2.0,1
+CUST1338,"Pillai, Manoj",Male,68.0,  bengaluru ,01/18/2026,Basic,Month-to-month,322.81,9,2905.29,1,Net Banking,True,2.0,1
+CUST1255,"KUMAR, ANAND",Male,51.0,thiruvananthapuram,03/19/2024,Basic,Month-to-month,291.55,31,9038.05,0,Debit Card,False,5.0,1
+CUST1942,"kumar, divya",Female,68.0,bengaluru,01/30/2025,Standard,Month-to-month,450.23,21,9454.83,0,Net Banking,True,3.0,1
+CUST1848,"  Menon, Kavya ",Female,49.0,  Kozhikode ,08/23/2022,Basic,One year,254.51,51,12980.01,1,UPI,False,5.0,0
+CUST1665,"nair, asha",Female,32.0,Kochi,04/30/2022,Standard,One year,525.85,54,28395.9,0,Credit Card,False,1.0,0
+CUST1560,"Joseph, Sruthi",Female,33.0,Chennai,07/31/2025,Premium,Month-to-month,862.59,15,12938.85,2,UPI,False,1.0,1
+CUST1208,"Krishnan, Manoj",,64.0,Kollam,05/16/2025,Basic,One year,356.49,17,6060.33,1,Debit Card,True,1.0,1
+CUST1287,"Pillai, Meera",Female,37.0,Kochi,02/27/2026,Basic,Two year,278.14,8,2225.12,0,Debit Card,False,3.0,0
+CUST1001,"Varma, Deepa",Female,70.0,Kozhikode,01/30/2025,Premium,Two year,859.8,21,18055.8,2,Net Banking,True,4.0,0
+CUST1341,"  Nair, Vishnu ",,38.0,THRISSUR,01/07/2026,Basic,One year,266.44,9,2397.96,3,UPI,False,2.0,0
+CUST1269,"Thomas, Pooja",Female,63.0,Thrissur,10/05/2024,Basic,Month-to-month,324.57,25,8114.25,1,Cash,True,3.0,0
+CUST1265,"MENON, PRIYA",Female,68.0,BENGALURU,10/09/2024,Basic,Two year,280.47,25,7011.75,2,Debit Card,True,3.0,0
+CUST1813,"  Patel, Arjun ",Male,60.0,  bengaluru ,02/11/2022,Basic,Two year,303.33,57,17289.81,2,Net Banking,True,4.0,0
+CUST1820,"Sharma, Rohan",Male,42.0,bengaluru,11/15/2021,Standard,Month-to-month,445.92,60,26755.2,4,Credit Card,False,1.0,1
+CUST1095,"Reddy, Kiran",Male,49.0,Chennai,06/29/2025,Basic,Two year,370.78,16,5932.48,1,Cash,False,3.0,0
+CUST1969,"GUPTA, VIVEK",,36.0,,04/14/2022,Basic,Month-to-month,319.51,55,17573.05,0,Cash,False,4.0,0
+CUST1042,"Sharma, Asha",Female,31.0,Bengaluru,10/11/2024,Basic,Two year,252.46,25,6311.5,5,Cash,False,,1
+CUST1802,"Joseph, Gayathri",Female,62.0,Chennai,06/17/2026,Basic,Month-to-month,317.98,4,1271.92,1,UPI,True,5.0,0
+CUST1818,"  Kumar, Gayathri ",Female,55.0,Bengaluru,12/29/2024,Premium,One year,861.8,22,18959.6,0,Cash,False,1.0,0
+CUST1859,"Varma, Divya",Female,73.0,thrissur,11/21/2023,Standard,Month-to-month,520.9,35,18231.5,3,Cash,True,2.0,1
+CUST1628,"Joseph, Pooja",Female,59.0,BENGALURU,11/28/2022,Basic,Month-to-month,327.41,47,15388.27,0,UPI,False,3.0,0
+CUST1045,"  das, kavya ",Female,20.0,kollam,11/15/2022,Premium,Month-to-month,732.99,48,35183.52,2,UPI,False,2.0,1
+CUST1161,"Varma, Deepa",,64.0,Chennai,03/18/2022,Basic,One year,337.17,56,18881.52,5,Debit Card,True,1.0,1
+CUST1727,"Rao, Rohan",Male,36.0,Kochi,04/21/2022,Basic,Month-to-month,303.04,55,16667.2,0,Credit Card,False,2.0,1
+CUST1629,"Nair, Hari",Male,46.0,  chennai ,03/02/2021,Premium,Two year,817.49,68,55589.32,1,Credit Card,False,1.0,0
+CUST1288,"Varma, Gayathri",Female,59.0,  Thiruvananthapuram ,02/20/2022,Standard,Month-to-month,479.3,57,27320.1,1,Net Banking,False,5.0,1
+CUST1589,"Krishnan, Kavya",Female,54.0,Kochi,09/08/2021,Basic,One year,309.05,62,19161.1,1,Credit Card,False,5.0,0
+CUST1892,"gupta, anjali",Female,66.0,Kozhikode,02/08/2021,Basic,One year,299.95,69,20696.55,0,Cash,True,4.0,0
+CUST1953,"Krishnan, Hari",Male,64.0,Thrissur,07/26/2022,Basic,Two year,307.56,51,15685.56,0,Net Banking,True,5.0,0
+CUST1575,"Iyer, Kiran",Male,58.0,Kollam,08/19/2022,Premium,Month-to-month,735.0,51,37485.0,1,Debit Card,False,2.0,1
+CUST1315,"varma, deepa",Female,72.0,Thiruvananthapuram,02/20/2025,Basic,Month-to-month,315.82,20,6316.4,1,Cash,True,4.0,1
+CUST1889,"  Kumar, Arjun ",Male,39.0,  Kozhikode ,08/05/2021,Standard,Month-to-month,553.79,63,34888.77,1,Credit Card,False,2.0,1
+CUST1230,"Joseph, Kiran",Male,59.0,chennai,11/16/2024,Basic,Month-to-month,315.48,23,7256.04,1,Debit Card,False,3.0,1
+CUST1809,"Krishnan, Sruthi",Female,45.0,  Thrissur ,11/18/2023,Basic,Two year,230.7,35,8074.5,2,Debit Card,False,5.0,0
+CUST1698,"Patel, Kiran",Male,40.0,,11/27/2022,Basic,Month-to-month,313.81,47,14749.07,3,Credit Card,False,2.0,1
+CUST1825,"GUPTA, SANJAY",Male,55.0,Kozhikode,11/13/2023,Basic,Two year,376.82,36,13565.52,0,Credit Card,False,4.0,0
+CUST1711,"menon, asha",Female,37.0,Thiruvananthapuram,05/23/2023,Standard,Month-to-month,468.8,41,19220.8,2,Credit Card,False,1.0,0
+CUST1076,"  Reddy, Sanjay ",Male,19.0,  BENGALURU ,11/20/2023,Basic,Month-to-month,354.89,35,12421.15,0,Net Banking,False,2.0,1
+CUST1633,"Thomas, Arun",Male,54.0,Kozhikode,04/05/2021,Standard,One year,528.96,67,35440.32,2,Credit Card,False,4.0,0
+CUST1975,"Nair, Rohan",Male,21.0,Thrissur,08/07/2026,Premium,Month-to-month,750.21,2,1500.42,1,Debit Card,False,2.0,1
+CUST1247,"Reddy, Manoj",Male,42.0,Bengaluru,09/16/2023,Basic,Month-to-month,353.81,38,13444.78,2,Cash,False,4.0,0
+CUST1819,"Pillai, Asha",Female,39.0,thiruvananthapuram,09/11/2026,Standard,Two year,492.21,1,492.21,1,Cash,False,2.0,0
+CUST1476,"Menon, Kavya",Female,30.0,Kochi,02/24/2022,Standard,One year,417.83,57,23816.31,2,Credit Card,False,5.0,0
+CUST1670,"Reddy, Sneha",Female,70.0,Chennai,03/28/2022,Premium,Month-to-month,815.17,55,44834.35,1,Cash,True,3.0,1
+CUST1085,"Krishnan, Pooja",Female,,bengaluru,04/27/2026,Standard,Two year,457.67,6,2746.02,3,Net Banking,,5.0,0
+CUST1469,"Patel, Lakshmi",Female,23.0,Kochi,11/16/2024,Standard,Month-to-month,470.16,23,10813.68,1,Credit Card,False,3.0,1
+CUST1225,"  Iyer, Arjun ",Male,,bengaluru,10/07/2021,Basic,Month-to-month,291.02,61,17752.22,1,UPI,,2.0,0
+CUST1774,"Das, Anjali",,58.0,Kochi,11/21/2020,Standard,One year,448.81,72,32314.32,0,Cash,False,5.0,0
+CUST1331,"Pillai, Aditya",Male,,THRISSUR,05/03/2023,Premium,One year,720.15,42,30246.3,0,UPI,,3.0,0
+CUST1233,"Krishnan, Sneha",Female,41.0,,08/24/2022,Basic,One year,316.55,50,15827.5,1,Cash,False,1.0,0
+CUST1588,"Menon, Aishwarya",Female,26.0,kochi,04/17/2026,Standard,Month-to-month,578.25,6,3469.5,1,Cash,False,1.0,1
+CUST1475,"Gupta, Pooja",Female,52.0,KOCHI,06/15/2024,Standard,Month-to-month,437.48,28,12249.44,3,Credit Card,False,,0
+CUST1890,"  Iyer, Hari ",Male,62.0,Kochi,03/12/2026,Standard,One year,492.3,7,3446.1,4,UPI,True,4.0,0
+CUST1870,"Pillai, Rahul",Male,20.0,Thiruvananthapuram,09/13/2021,Basic,Month-to-month,297.43,62,18440.66,0,Net Banking,False,5.0,0
+CUST1599,"Varma, Divya",Female,27.0,  Chennai ,12/17/2021,Standard,Month-to-month,496.32,59,29282.88,2,Net Banking,False,5.0,0
+CUST1421,"Rao, Asha",Female,26.0,Bengaluru,04/07/2022,Basic,Two year,272.56,55,14990.8,0,Credit Card,False,3.0,0
+CUST1687,"THOMAS, SRUTHI",Female,37.0,kochi,04/12/2026,Standard,Month-to-month,483.47,6,2900.82,0,UPI,False,,1
+CUST1182,"Varma, Arjun",Male,60.0,  Kollam ,12/10/2021,Standard,Month-to-month,496.18,59,29274.62,0,Cash,True,2.0,0
+CUST1617,"Varma, Vishnu",Male,42.0,bengaluru,07/01/2021,Standard,One year,436.26,64,27920.64,4,Credit Card,False,2.0,1
+CUST1332,"Das, Suresh",Male,63.0,Kollam,11/16/2020,Basic,Month-to-month,273.11,72,19663.92,2,Debit Card,True,4.0,0
+CUST1438,"Sharma, Sanjay",Male,38.0,Kollam,11/12/2020,Basic,Two year,253.0,72,18216.0,2,Net Banking,False,2.0,0
+CUST1049,"Nair, Kavya",Female,37.0,Bengaluru,01/12/2024,Basic,One year,320.03,34,10881.02,3,UPI,False,2.0,0
+CUST1005,"IYER, GAYATHRI",Female,51.0,Kozhikode,11/25/2020,Standard,One year,554.23,72,39904.56,2,Debit Card,False,2.0,0
+CUST1529,"  Kumar, Kavya ",Female,36.0,  Chennai ,08/19/2025,Basic,Month-to-month,203.13,14,2843.82,1,Debit Card,False,4.0,1
+CUST1234,"Joseph, Arjun",Male,28.0,KOCHI,09/09/2022,Standard,Two year,545.05,50,27252.5,0,Credit Card,False,5.0,0
+CUST1486,"Thomas, Suresh",Male,61.0,Kochi,10/02/2021,Basic,Two year,291.79,61,17799.19,2,Net Banking,True,,1
+CUST1994,"gupta, kavya",Female,48.0,THIRUVANANTHAPURAM,04/08/2025,Basic,Month-to-month,374.43,19,7114.17,2,Debit Card,False,3.0,1
+CUST1497,"Joseph, Arjun",Male,43.0,Kollam,05/22/2025,Standard,Two year,457.61,17,7779.37,1,UPI,False,3.0,0
+CUST1898,"Gupta, Aditya",Male,65.0,Kochi,01/19/2022,Premium,Month-to-month,786.96,58,45643.68,1,UPI,True,4.0,1
+CUST1106,"Reddy, Deepa",Female,70.0,Kochi,07/24/2023,Standard,Month-to-month,534.6,39,20849.4,1,Net Banking,True,,1
+CUST1443,"  Krishnan, Manoj ",Male,39.0,KOZHIKODE,05/19/2025,Basic,Month-to-month,210.58,17,3579.86,2,Net Banking,False,5.0,0
+CUST1488,"GUPTA, SNEHA",Female,72.0,chennai,02/01/2022,Basic,One year,231.49,57,13194.93,3,Net Banking,True,2.0,0
+CUST1646,"Sharma, Vishnu",Male,44.0,  KOCHI ,06/30/2026,Basic,One year,263.25,4,1053.0,2,Credit Card,False,,0
+CUST1012,"Rao, Priya",,69.0,Chennai,09/25/2025,Basic,One year,291.37,13,3787.81,3,Credit Card,True,4.0,1
+CUST1738,"Das, Divya",Female,56.0,Kozhikode,09/11/2023,Basic,One year,306.94,38,11663.72,0,Net Banking,False,5.0,0
+CUST1726,"MENON, AISHWARYA",Female,22.0,  Kozhikode ,04/09/2024,Basic,Two year,324.38,31,10055.78,3,Debit Card,False,3.0,0
+CUST1190,"Patel, Meera",Female,61.0,KOCHI,11/22/2022,Standard,One year,517.45,47,24320.15,1,UPI,True,2.0,0
+CUST1947,"Sharma, Aditya",Male,72.0,Kollam,06/24/2021,Basic,One year,279.19,65,18147.35,0,Debit Card,True,3.0,0
+CUST1832,"Sharma, Aditya",Male,70.0,Kochi,05/31/2025,Basic,Month-to-month,301.18,17,5120.06,2,Cash,True,2.0,0
+CUST1282,"Varma, Kavya",Female,58.0,Chennai,09/10/2024,Basic,Month-to-month,318.68,26,8285.68,1,Cash,False,5.0,0
+CUST1029,"Reddy, Kiran",,26.0,KOLLAM,03/06/2021,Premium,One year,739.44,68,50281.92,0,UPI,False,3.0,0
+CUST1169,"Joseph, Manoj",Male,45.0,KOZHIKODE,01/11/2025,Basic,Month-to-month,247.59,21,5199.39,2,Net Banking,False,2.0,1
+CUST1180,"Menon, Anjali",Female,56.0,Thrissur,02/27/2024,Basic,Month-to-month,311.91,32,9981.12,4,Debit Card,False,2.0,0
+CUST1100,"Gupta, Aishwarya",Female,34.0,Thiruvananthapuram,06/10/2023,Basic,Month-to-month,291.87,41,11966.67,4,Credit Card,False,2.0,1
+CUST1197,"Sharma, Aditya",Male,23.0,Kochi,11/22/2024,Premium,Month-to-month,709.32,23,16314.36,2,Credit Card,False,3.0,1
+CUST1495,"Das, Manoj",Male,47.0,Kochi,02/19/2022,Standard,Month-to-month,505.39,57,28807.23,0,Cash,False,1.0,0
+CUST1721,"Nair, Lakshmi",Female,30.0,KOCHI,01/26/2023,Premium,Month-to-month,756.71,45,34051.95,1,UPI,False,1.0,1
+CUST1647,"Thomas, Asha",Female,19.0,Thrissur,06/11/2024,Basic,Month-to-month,283.28,29,8215.12,1,Net Banking,False,3.0,0
+CUST1980,"Gupta, Kavya",Female,71.0,kollam,05/05/2024,Basic,Month-to-month,344.22,30,10326.6,2,UPI,True,1.0,1
+CUST1934,"RAO, ANAND",Male,66.0,Kozhikode,02/06/2025,Standard,Two year,477.52,21,10027.92,3,Debit Card,True,,0
+CUST1710,"  Sharma, Gayathri ",Female,19.0,  Thrissur ,05/21/2022,Basic,One year,218.17,54,11781.18,2,Credit Card,False,3.0,0
+CUST1373,"Patel, Suresh",Male,71.0,Kochi,07/29/2025,Premium,Month-to-month,787.28,15,11809.2,0,UPI,True,3.0,0
+CUST1678,"Reddy, Lakshmi",Female,68.0,Thrissur,02/18/2024,Premium,One year,768.91,32,24605.12,1,Cash,True,1.0,0
+CUST1885,"Krishnan, Priya",Female,49.0,Chennai,08/17/2022,Basic,Month-to-month,276.82,51,14117.82,1,Cash,False,1.0,1
+CUST1648,"Pillai, Aishwarya",Female,61.0,Kollam,01/07/2021,Basic,Month-to-month,338.71,70,23709.7,1,,True,4.0,0
+CUST1797,"  Iyer, Vivek ",Male,52.0,Kozhikode,06/08/2022,Premium,One year,796.62,53,42220.86,0,Credit Card,False,4.0,0
+CUST1847,"Patel, Suresh",Male,46.0,BENGALURU,06/29/2023,Basic,One year,278.39,40,11135.6,2,Debit Card,False,2.0,0
+CUST1460,"KUMAR, NISHA",Female,55.0,Thiruvananthapuram,01/25/2026,Standard,Two year,547.79,9,4930.11,1,Net Banking,False,4.0,0
+CUST1413,"menon, hari",Male,27.0,Thiruvananthapuram,04/21/2026,Standard,Month-to-month,571.14,6,3426.84,1,Cash,False,,0
+CUST1131,"  reddy, asha ",Female,57.0,Chennai,08/11/2022,Standard,Two year,523.52,51,26699.52,3,Net Banking,False,5.0,0
+CUST1039,"Reddy, Asha",Female,35.0,  Thiruvananthapuram ,08/14/2026,Premium,Two year,826.4,2,1652.8,2,Cash,False,4.0,1
+CUST1434,"Nair, Vishnu",Male,41.0,Kollam,09/11/2023,Basic,One year,289.64,38,11006.32,2,Credit Card,False,5.0,0
+CUST1215,"Das, Vivek",Male,,Bengaluru,01/23/2026,Basic,Month-to-month,408.11,9,3672.99,1,Cash,,2.0,1
+CUST1555,"Iyer, Revathi",Female,49.0,BENGALURU,05/16/2023,Premium,Month-to-month,792.82,42,33298.44,4,Credit Card,False,4.0,1
+CUST1566,"Das, Suresh",Male,34.0,  Thiruvananthapuram ,09/04/2024,Basic,Two year,286.2,26,7441.2,4,Credit Card,False,5.0,0
+CUST1762,"  Nair, Meera ",Female,68.0,Thiruvananthapuram,12/09/2022,Basic,Month-to-month,407.08,47,19132.76,3,Net Banking,True,4.0,1
+CUST1474,"Nair, Meera",Female,70.0,Kochi,02/04/2024,Basic,Month-to-month,393.09,33,12971.97,3,Credit Card,True,2.0,1
+CUST1456,"Nair, Vishnu",Male,26.0,Chennai,01/18/2023,Standard,Two year,489.7,46,22526.2,2,UPI,False,1.0,0
+CUST1811,"Menon, Deepa",Female,64.0,Bengaluru,01/22/2026,Standard,Two year,525.28,9,4727.52,0,UPI,True,2.0,0
+CUST1260,"  Rao, Revathi ",Female,55.0,Chennai,02/17/2022,Premium,Month-to-month,747.14,57,42586.98,3,Debit Card,False,1.0,1
+CUST1816,"  GUPTA, ADITYA ",Male,64.0,Chennai,05/08/2021,Standard,Two year,543.52,66,35872.32,1,Credit Card,True,2.0,0
+CUST1035,"Thomas, Anand",Male,55.0,Bengaluru,09/05/2023,Standard,Two year,453.57,38,17235.66,3,Credit Card,False,2.0,0
+CUST1827,"rao, nisha",Female,60.0,  Thrissur ,12/11/2024,Basic,Two year,308.15,22,6779.3,0,Credit Card,True,1.0,0
+CUST1309,"MENON, HARI",Male,47.0,BENGALURU,09/17/2022,Basic,Two year,297.1,50,14855.0,1,Cash,False,4.0,0
+CUST1276,"Das, Nikhil",Male,36.0,  Thrissur ,05/15/2021,Basic,Month-to-month,335.19,66,22122.54,1,Net Banking,False,5.0,0
+CUST1636,"  Iyer, Manoj ",Male,25.0,kozhikode,03/10/2025,Standard,Month-to-month,468.63,20,9372.6,4,Net Banking,False,4.0,1
+CUST1654,"iyer, nisha",Female,54.0,KOZHIKODE,11/11/2022,Basic,Month-to-month,351.27,48,16860.96,2,Cash,False,4.0,1
+CUST1622,"Thomas, Rajesh",Male,54.0,  Bengaluru ,07/27/2022,Basic,Month-to-month,275.55,51,14053.05,1,Debit Card,False,2.0,0
+CUST1835,"Joseph, Asha",Female,55.0,Kochi,04/21/2021,Basic,Month-to-month,336.4,67,22538.8,2,Credit Card,False,3.0,1
+CUST1844,"KRISHNAN, HARI",Male,51.0,Thrissur,12/20/2024,Basic,One year,320.18,22,7043.96,0,UPI,False,2.0,0
+CUST1393,"Pillai, Anjali",Female,37.0,Kozhikode,09/21/2026,Standard,One year,561.81,1,561.81,2,Cash,False,2.0,1
+CUST1943,"Gupta, Arjun",Male,38.0,  Chennai ,03/01/2021,Standard,One year,500.66,69,34545.54,3,UPI,False,1.0,0
+CUST1107,"Menon, Anjali",Female,22.0,Kochi,09/09/2025,Standard,Two year,551.0,13,7163.0,2,Credit Card,False,2.0,1
+CUST1950,"DAS, RAJESH",Male,,bengaluru,11/06/2024,Standard,Month-to-month,571.57,24,13717.68,2,UPI,,3.0,1
+CUST1524,"Joseph, Nikhil",Male,51.0,Bengaluru,08/11/2022,Basic,Month-to-month,328.36,51,16746.36,4,Debit Card,False,4.0,1
+CUST1784,"Kumar, Sanjay",Male,73.0,  Bengaluru ,09/04/2022,Basic,One year,337.23,50,16861.5,1,Cash,True,3.0,0
+CUST1047,"Iyer, Anjali",Female,30.0,,11/03/2024,Basic,Two year,282.45,24,6778.8,3,UPI,False,3.0,1
+CUST1203,"  Kumar, Deepa ",Female,24.0,  Thrissur ,03/23/2026,Premium,One year,856.03,7,5992.21,0,Debit Card,False,5.0,0
+CUST1930,"Pillai, Deepa",Female,71.0,Thiruvananthapuram,12/13/2025,Basic,One year,352.76,10,3527.6,0,Cash,True,3.0,0
+CUST1631,"NAIR, ROHAN",Male,28.0,Thrissur,03/06/2023,Standard,Month-to-month,485.97,44,21382.68,1,Credit Card,False,4.0,0
+CUST1021,"Reddy, Suresh",Male,62.0,Bengaluru,04/14/2022,Premium,Month-to-month,874.34,55,48088.7,2,Net Banking,True,3.0,1
+CUST1402,"Menon, Arjun",Male,35.0,THRISSUR,02/02/2023,Basic,One year,246.96,45,11113.2,0,Debit Card,False,5.0,0
+CUST1083,"Nair, Sneha",Female,32.0,Thrissur,12/22/2021,Basic,One year,320.99,59,18938.41,1,UPI,False,,0
+CUST1130,"Sharma, Deepa",Female,71.0,,07/09/2023,Standard,One year,521.6,40,20864.0,0,UPI,True,2.0,0
+CUST1415,"Kumar, Sruthi",Female,48.0,Thiruvananthapuram,05/06/2026,Premium,Two year,787.56,5,3937.8,4,Debit Card,False,1.0,1
+CUST1990,"Thomas, Arjun",Male,26.0,Kozhikode,08/05/2022,Standard,Two year,494.12,51,25200.12,2,Credit Card,False,2.0,0
+CUST1841,"Kumar, Asha",Female,60.0,Kochi,06/28/2024,Basic,Month-to-month,366.4,28,10259.2,1,Net Banking,True,3.0,0
+CUST1741,"PILLAI, MEERA",,56.0,Bengaluru,03/19/2021,Standard,One year,437.31,68,29737.08,0,Debit Card,False,2.0,0
+CUST1697,"  Das, Pooja ",Female,29.0,BENGALURU,11/24/2020,Premium,Month-to-month,760.66,72,54767.52,1,Net Banking,False,5.0,0
+CUST1286,"Joseph, Rajesh",,60.0,Chennai,09/30/2026,Standard,Month-to-month,456.03,1,456.03,2,Cash,True,3.0,1
+CUST1123,"Rao, Manoj",Male,38.0,Bengaluru,12/12/2025,Premium,Month-to-month,819.56,10,8195.6,2,Debit Card,False,4.0,1
+CUST1033,"  GUPTA, POOJA ",Female,59.0,  Kochi ,02/16/2023,Basic,Month-to-month,294.98,45,13274.1,1,Debit Card,False,2.0,0
+CUST1982,"Joseph, Nisha",Female,22.0,Bengaluru,07/08/2025,Premium,One year,780.03,16,12480.48,2,Debit Card,False,3.0,1
+CUST1516,"  Menon, Revathi ",Female,34.0,Thiruvananthapuram,11/25/2021,Premium,Two year,793.82,60,47629.2,2,Net Banking,False,4.0,0
+CUST1923,"Rao, Suresh",Male,28.0,Kochi,12/30/2021,Standard,Month-to-month,490.29,58,28436.82,1,Debit Card,False,4.0,0
+CUST1019,"Reddy, Rajesh",Male,50.0,,05/09/2023,Standard,One year,518.46,42,21775.32,2,Debit Card,False,5.0,0
+CUST1932,"Menon, Arjun",Male,30.0,Bengaluru,02/24/2025,Basic,Month-to-month,217.04,20,4340.8,1,UPI,False,4.0,1
+CUST1219,"  iyer, sruthi ",Female,18.0,Kollam,07/02/2021,Basic,Two year,231.62,64,14823.68,1,Debit Card,False,5.0,0
+CUST1891,"  Joseph, Asha ",Female,62.0,  Bengaluru ,06/19/2024,Premium,One year,795.37,28,22270.36,2,Cash,True,4.0,0
+CUST1810,"rao, suresh",Male,54.0,KOZHIKODE,12/20/2023,Basic,Two year,297.31,34,10108.54,1,Debit Card,False,4.0,0
+CUST1481,"PILLAI, ASHA",Female,52.0,KOLLAM,01/13/2021,Premium,Month-to-month,791.17,70,55381.9,3,Credit Card,False,1.0,1
+CUST1931,"Rao, Pooja",Female,50.0,  Chennai ,12/23/2025,Standard,Month-to-month,466.13,10,4661.3,0,Credit Card,False,1.0,0
+CUST1356,"Gupta, Vishnu",Male,54.0,Bengaluru,06/09/2026,Standard,One year,482.33,4,1929.32,3,Cash,False,3.0,0
+CUST1661,"KUMAR, POOJA",Female,46.0,Thiruvananthapuram,11/15/2023,Premium,Month-to-month,787.5,36,28350.0,1,Debit Card,False,4.0,1
+CUST1224,"JOSEPH, ANJALI",Female,42.0,Bengaluru,01/12/2023,Standard,Month-to-month,558.29,46,25681.34,1,Cash,False,3.0,0
+CUST1759,"Pillai, Sruthi",Female,24.0,Thiruvananthapuram,04/10/2021,Standard,Month-to-month,480.44,67,32189.48,1,Credit Card,False,3.0,0
+CUST1092,"REDDY, MEERA",Female,72.0,Bengaluru,02/09/2025,Premium,Month-to-month,758.38,20,15167.6,1,UPI,True,4.0,1
+CUST1151,"THOMAS, SANJAY",Male,53.0,KOCHI,07/21/2026,Standard,Month-to-month,496.11,3,1488.33,3,Debit Card,False,2.0,1
+CUST1989,"Iyer, Aishwarya",Female,,kozhikode,09/29/2025,Premium,Month-to-month,725.8,13,9435.4,0,Debit Card,,4.0,0
+CUST1317,"Reddy, Nisha",Female,62.0,Thiruvananthapuram,11/18/2022,Premium,Two year,744.31,48,35726.88,1,UPI,True,5.0,0
+CUST1448,"Varma, Deepa",Female,36.0,Bengaluru,06/13/2023,Standard,Month-to-month,492.4,41,20188.4,2,UPI,False,4.0,1
+CUST1803,"Das, Lakshmi",Female,48.0,  Thiruvananthapuram ,03/26/2024,Standard,Month-to-month,497.83,31,15432.73,0,Credit Card,False,5.0,0
+CUST1745,"Kumar, Anand",,42.0,THIRUVANANTHAPURAM,05/24/2023,Standard,Month-to-month,563.39,41,23098.99,0,Net Banking,False,1.0,1
+CUST1522,"Iyer, Hari",Male,33.0,Thiruvananthapuram,01/27/2022,Standard,Two year,458.19,57,26116.83,2,Cash,False,3.0,0
+CUST1279,"  PATEL, RAJESH ",Male,40.0,  Chennai ,12/02/2025,Standard,Month-to-month,462.71,11,5089.81,0,,False,3.0,1
+CUST1583,"  Iyer, Rajesh ",Male,36.0,Thiruvananthapuram,05/13/2023,Standard,Month-to-month,506.23,42,21261.66,2,Net Banking,False,3.0,0
+CUST1764,"Menon, Aditya",Male,45.0,Thrissur,01/10/2021,Standard,Month-to-month,482.37,70,33765.9,2,Net Banking,False,3.0,0
+CUST1604,"sharma, divya",Female,34.0,CHENNAI,12/26/2021,Premium,One year,764.49,59,45104.91,0,UPI,False,3.0,0
+CUST1988,"Das, Sanjay",Male,62.0,Thiruvananthapuram,12/25/2023,Standard,Month-to-month,433.35,34,14733.9,3,Net Banking,True,3.0,1
+CUST1349,"Kumar, Hari",Male,56.0,Thiruvananthapuram,04/01/2021,Basic,Month-to-month,224.92,67,15069.64,3,UPI,False,3.0,0
+CUST1927,"Thomas, Rahul",Male,40.0,Kochi,03/15/2025,Basic,Two year,295.33,19,5611.27,4,Net Banking,False,4.0,0
+CUST1374,"Rao, Revathi",Female,63.0,CHENNAI,11/22/2020,Standard,One year,565.44,72,40711.68,0,Net Banking,True,5.0,0
+CUST1400,"Nair, Aishwarya",Female,70.0,Kochi,04/02/2025,Standard,Month-to-month,477.24,19,9067.56,1,UPI,True,4.0,0
+CUST1704,"Reddy, Arjun",Male,50.0,  Thrissur ,06/12/2026,Basic,Month-to-month,231.59,4,926.36,4,Net Banking,False,5.0,0
+CUST1257,"Sharma, Sanjay",Male,29.0,thiruvananthapuram,10/09/2022,Premium,Month-to-month,936.44,49,45885.56,1,UPI,False,2.0,1
+CUST1944,"Pillai, Vivek",Male,58.0,Kochi,11/14/2022,Standard,One year,493.65,48,23695.2,1,Cash,False,3.0,0
+CUST1851,"Sharma, Asha",,27.0,Kochi,09/16/2021,Premium,Month-to-month,784.59,62,48644.58,1,Cash,False,1.0,1
+CUST1072,"iyer, rohan",Male,44.0,Thiruvananthapuram,06/27/2021,Basic,Month-to-month,283.73,65,18442.45,1,Cash,False,4.0,0
+CUST1195,"iyer, rohan",Male,33.0,kollam,02/04/2024,Premium,Month-to-month,850.35,33,28061.55,2,Net Banking,False,5.0,1
+CUST1483,"Kumar, Aishwarya",Female,,  Kochi ,05/16/2026,Standard,One year,516.31,5,2581.55,2,Cash,,5.0,1
+CUST1855,"Nair, Priya",Female,69.0,THRISSUR,06/12/2026,Standard,Month-to-month,453.78,4,1815.12,2,UPI,True,2.0,1
+CUST1137,"Joseph, Arun",Male,53.0,  KOCHI ,10/21/2023,Basic,Month-to-month,279.69,36,10068.84,2,Net Banking,False,4.0,0
+CUST1494,"SHARMA, SANJAY",Male,22.0,Kochi,08/25/2023,Premium,One year,855.49,38,32508.62,2,Debit Card,False,2.0,0
+CUST1772,"Rao, Suresh",Male,68.0,Bengaluru,11/01/2023,Basic,One year,349.85,36,12594.6,0,Cash,True,3.0,0
+CUST1550,"Gupta, Revathi",Female,48.0,,01/08/2024,Premium,One year,754.31,34,25646.54,1,Net Banking,False,5.0,0
+CUST1462,"Kumar, Anjali",Female,49.0,Thrissur,05/14/2022,Basic,One year,324.19,54,17506.26,1,Net Banking,False,2.0,0
+CUST1201,"Iyer, Meera",Female,18.0,kochi,06/07/2025,Basic,Two year,190.33,17,3235.61,1,UPI,False,2.0,0
+CUST1312,"Varma, Hari",Male,25.0,  Kozhikode ,09/08/2023,Basic,Month-to-month,268.6,38,10206.8,4,Debit Card,False,4.0,1
+CUST1290,"Iyer, Lakshmi",Female,23.0,kochi,09/30/2021,Basic,One year,269.49,61,16438.89,0,Debit Card,False,1.0,0
+CUST1960,"Iyer, Vishnu",Male,,Kollam,08/19/2022,Basic,Month-to-month,288.56,51,14716.56,2,Debit Card,,4.0,0
+CUST1189,"Das, Aditya",Male,74.0,Thiruvananthapuram,03/01/2024,Standard,Two year,475.12,32,15203.84,3,Debit Card,True,2.0,0
+CUST1763,"Das, Sruthi",Female,55.0,  bengaluru ,10/03/2023,Basic,One year,280.37,37,10373.69,0,Credit Card,False,4.0,0
+CUST1112,"  Reddy, Sruthi ",Female,42.0,KOZHIKODE,06/15/2023,Standard,Two year,441.94,41,18119.54,2,Credit Card,False,2.0,0
+CUST1949,"Joseph, Anand",Male,49.0,Kochi,08/04/2021,Premium,Month-to-month,837.76,63,52778.88,0,Debit Card,False,4.0,0
+CUST1183,"Iyer, Kavya",Female,57.0,Kollam,10/22/2024,Basic,Month-to-month,252.26,24,6054.24,4,Debit Card,False,,0
+CUST1152,"Krishnan, Revathi",Female,29.0,Thiruvananthapuram,08/27/2021,Premium,One year,843.9,63,53165.7,1,Net Banking,False,3.0,0
+CUST1824,"Patel, Meera",Female,50.0,Kochi,08/26/2025,Premium,Two year,850.25,14,11903.5,0,Cash,False,5.0,0
+CUST1325,"  Pillai, Arjun ",,25.0,  Kozhikode ,06/21/2026,Basic,Month-to-month,264.08,4,1056.32,0,UPI,False,4.0,0
+CUST1703,"  Kumar, Arun ",Male,39.0,Kozhikode,01/26/2026,Standard,Month-to-month,503.38,9,4530.42,2,Net Banking,False,,1
+CUST1044,"Krishnan, Vivek",Male,38.0,Thiruvananthapuram,08/26/2024,Premium,Two year,752.72,26,19570.72,1,Debit Card,False,5.0,0
+CUST1444,"  Nair, Kavya ",Female,40.0,Kochi,04/06/2022,Basic,Two year,317.77,55,17477.35,4,Credit Card,False,2.0,0
+CUST1787,"Joseph, Meera",Female,29.0,Kochi,12/05/2024,Premium,One year,860.66,23,19795.18,0,UPI,False,4.0,0
+CUST1006,"Sharma, Kiran",Male,48.0,  Kollam ,04/20/2023,Premium,Month-to-month,847.45,43,36440.35,3,Cash,False,2.0,1
+CUST1250,"Das, Anand",Male,29.0,kochi,02/28/2022,Standard,Month-to-month,521.46,56,29201.76,0,Cash,False,5.0,1
+CUST1823,"Varma, Gayathri",Female,52.0,Kochi,01/13/2025,Basic,One year,361.8,21,7597.8,2,Net Banking,False,1.0,0
+CUST1075,"Kumar, Rohan",Male,51.0,Thiruvananthapuram,06/17/2022,Standard,Month-to-month,498.02,53,26395.06,6,UPI,False,5.0,1
+CUST1512,"Menon, Aishwarya",Female,38.0,Chennai,12/24/2025,Basic,Month-to-month,314.41,10,3144.1,0,Debit Card,False,5.0,1
+CUST1940,"Nair, Lakshmi",Female,59.0,Kochi,08/20/2022,Basic,Month-to-month,265.48,51,13539.48,2,Cash,False,5.0,0
+CUST1391,"Nair, Hari",Male,33.0,Thrissur,09/18/2022,Basic,Month-to-month,280.85,50,14042.5,2,,False,1.0,0
+CUST1895,"Patel, Divya",Female,58.0,Kollam,12/18/2023,Standard,Month-to-month,430.72,34,14644.48,2,Cash,False,4.0,1
+CUST1432,"Rao, Kavya",Female,53.0,Kozhikode,04/07/2026,Standard,Two year,507.34,6,3044.04,0,Net Banking,False,1.0,0
+CUST1068,"Thomas, Suresh",Male,46.0,Bengaluru,02/14/2024,Basic,Month-to-month,281.75,33,9297.75,3,Cash,False,4.0,0
+CUST1167,"  varma, hari ",Male,28.0,Kochi,12/06/2022,Basic,Two year,340.52,47,16004.44,1,Debit Card,False,4.0,0
+CUST1904,"  Joseph, Vivek ",Male,39.0,Kollam,10/07/2022,Premium,Two year,775.47,49,37998.03,0,Credit Card,False,3.0,0
+CUST1730,"Kumar, Lakshmi",Female,35.0,CHENNAI,02/23/2026,Standard,Month-to-month,475.99,8,3807.92,1,Cash,False,1.0,1
+CUST1554,"Iyer, Meera",Female,,Bengaluru,03/01/2025,Standard,One year,480.18,20,9603.6,5,UPI,,5.0,0
+CUST1366,"THOMAS, RAJESH",Male,20.0,Kozhikode,01/16/2023,Basic,Month-to-month,303.44,46,13958.24,0,UPI,False,1.0,1
+CUST1345,"JOSEPH, SANJAY",,47.0,Kozhikode,01/10/2024,Standard,Month-to-month,491.88,34,16723.92,0,Debit Card,False,3.0,0
+CUST1584,"Patel, Hari",Male,22.0,Kozhikode,08/10/2023,Standard,Two year,534.1,39,20829.9,1,Credit Card,False,2.0,1
+CUST1535,"PILLAI, NIKHIL",Male,45.0,  THIRUVANANTHAPURAM ,11/06/2023,Premium,Month-to-month,866.1,36,31179.6,0,Debit Card,False,4.0,0
+CUST1398,"  Patel, Vivek ",Male,50.0,Kochi,04/13/2024,Premium,Two year,788.26,31,24436.06,0,Cash,False,3.0,0
+CUST1185,"Gupta, Suresh",Male,42.0,Kochi,09/24/2021,Basic,Two year,364.83,62,22619.46,0,Net Banking,False,4.0,0
+CUST1348,"DAS, VIVEK",Male,54.0,Kochi,08/16/2024,Basic,Month-to-month,258.63,26,6724.38,5,UPI,False,2.0,1
+CUST1615,"KRISHNAN, ANJALI",Female,72.0,Thiruvananthapuram,07/25/2024,Premium,One year,726.73,27,19621.71,2,UPI,True,3.0,1
+CUST1919,"Sharma, Sruthi",Female,69.0,kozhikode,12/04/2020,Basic,One year,285.6,71,20277.6,0,UPI,True,4.0,0
+CUST1211,"Varma, Revathi",Female,24.0,Bengaluru,10/01/2026,Standard,Two year,454.27,1,454.27,1,Cash,False,4.0,0
+CUST1579,"RAO, SURESH",Male,66.0,KOLLAM,08/19/2026,Basic,Month-to-month,350.16,2,700.32,0,Net Banking,True,5.0,0
+CUST1502,"  Joseph, Anjali ",Female,42.0,Bengaluru,10/11/2021,Basic,Month-to-month,231.69,61,14133.09,2,Debit Card,False,5.0,0
+CUST1537,"Thomas, Manoj",Male,64.0,  Bengaluru ,12/25/2025,Premium,Two year,813.26,10,8132.6,2,Net Banking,True,3.0,0
+CUST1196,"  Patel, Vishnu ",Male,40.0,Thiruvananthapuram,02/28/2024,Basic,One year,272.79,32,8729.28,2,Credit Card,False,,0
+CUST1175,"nair, suresh",Male,73.0,bengaluru,09/08/2021,Basic,Two year,339.17,62,21028.54,2,Cash,True,3.0,0
